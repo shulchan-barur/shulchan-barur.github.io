@@ -71,6 +71,8 @@
 
   const ICON = {
     play: '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="transform:scaleX(-1)"><path d="M6 3v18l15-9z"/></svg>',
+    video: '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none"/></svg>',
+    podcast: '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 10.2c3-1 6.3-.8 9 .6M8.2 13.2c2.4-.7 5-.5 7.2.5M9 16c1.8-.4 3.7-.3 5.3.4"/></svg>',
     headphones: '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>'
   };
   function icon(name) { const s = document.createElement('span'); s.innerHTML = ICON[name]; return s.firstChild; }

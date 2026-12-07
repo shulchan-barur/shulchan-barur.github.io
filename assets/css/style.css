@@ -219,3 +219,10 @@ section{scroll-margin-top:20px}
   .lesson__side{position:static}
   .panel{max-height:none}
 }
+
+/* media badges on topic rows */
+.media-badges{display:inline-flex;gap:6px;margin-inline-start:auto;font-family:var(--sans)}
+.mb{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:500;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.mb svg{width:15px;height:15px}
+.mb--video{background:var(--ink);color:var(--gold)}
+.mb--audio{background:var(--sand);color:var(--brown-d)}

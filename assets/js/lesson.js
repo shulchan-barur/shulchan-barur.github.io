@@ -60,13 +60,13 @@
   }
 
   const btns = el('div', { class: 'btns' });
-  if (lesson.video.length) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, 'פתיחה ביוטיוב'));
+  if (lesson.video.length) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
   if (lesson.video.length && lesson.audio.length) {
     const audioBox = el('div', { hidden: true, style: 'width:100%' }, el('audio', { controls: true, preload: 'none', src: lesson.audio[0].url, style: 'width:100%' }));
     btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: () => { audioBox.hidden = !audioBox.hidden; } }, icon('headphones'), 'האזנה (שמע בלבד)'));
     main.append(btns, audioBox);
   } else main.append(btns);
-  btns.append(el('a', { class: 'btn btn--ghost', href: SPOTIFY, target: '_blank', rel: 'noopener' }, 'הפודקאסט בספוטיפיי'));
+  btns.append(el('a', { class: 'btn btn--ghost', href: SPOTIFY, target: '_blank', rel: 'noopener' }, icon('podcast'), 'הפודקאסט בספוטיפיי'));
   btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: share }, 'שיתוף'));
 
   async function share(e) {

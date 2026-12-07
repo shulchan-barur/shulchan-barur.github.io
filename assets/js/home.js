@@ -35,9 +35,9 @@
     const btns = document.getElementById('latestBtns');
     btns.append(el('a', { class: 'btn btn--dark', href: lessonUrl(latest) }, 'לדף השיעור עם הטקסט'));
     if (latest.video && latest.video.length)
-      btns.append(el('a', { class: 'btn btn--ghost', href: 'https://www.youtube.com/watch?v=' + latest.video[0].yt, target: '_blank', rel: 'noopener' }, 'צפייה ביוטיוב'));
+      btns.append(el('a', { class: 'btn btn--ghost', href: 'https://www.youtube.com/watch?v=' + latest.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'צפייה ביוטיוב'));
     else
-      btns.append(el('a', { class: 'btn btn--ghost', href: 'https://open.spotify.com/show/7yI4ZFXzVXXzbGgMYFyiuz', target: '_blank', rel: 'noopener' }, 'האזנה בספוטיפיי'));
+      btns.append(el('a', { class: 'btn btn--ghost', href: 'https://open.spotify.com/show/7yI4ZFXzVXXzbGgMYFyiuz', target: '_blank', rel: 'noopener' }, icon('podcast'), 'האזנה בספוטיפיי'));
   }
 
   function videoPlayer(yt, label) {
@@ -138,9 +138,17 @@
       const span = first.from === last.to ? 'סימן ' + toHeb(first.from) : 'סימנים ' + toHeb(first.from) + '–' + toHeb(last.to);
       const open = !!q.trim() || groups.length <= 3;
       results.append(el('details', { class: 'topic', open },
-        el('summary', { class: 'topic__title' }, el('span', null, g.topic || PARTS[g.part].name), el('small', null, PARTS[g.part].name + ' · ' + span + ' · ' + g.items.length + ' שיעורים')),
+        el('summary', { class: 'topic__title' }, el('span', null, g.topic || PARTS[g.part].name), el('small', null, PARTS[g.part].name + ' · ' + span + ' · ' + g.items.length + ' שיעורים'), mediaBadges(g.items)),
         el('div', { class: 'grid' }, g.items.map(lessonCard))));
     }
+  }
+  function mediaBadges(items) {
+    const v = items.filter((l) => l.video && l.video.length).length;
+    const a = items.filter((l) => l.audio && l.audio.length).length;
+    const box = el('span', { class: 'media-badges' });
+    if (v) box.append(el('span', { class: 'mb mb--video', title: v + ' שיעורים בווידאו' }, icon('video'), 'וידאו' + (v < items.length ? ' ' + v : '')));
+    if (a) box.append(el('span', { class: 'mb mb--audio', title: a + ' שיעורים בשמע' }, icon('headphones'), 'שמע' + (a < items.length ? ' ' + a : '')));
+    return box;
   }
   render();
   if (params.get('q') || params.get('part')) document.getElementById('archive').scrollIntoView();
