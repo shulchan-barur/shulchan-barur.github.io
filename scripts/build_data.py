@@ -50,6 +50,31 @@ TOPIC_PART = {
     "קידושין": "eh", "כתובות": "eh", "גיטין": "eh", "יבום": "eh", "חליצה": "eh",
 }
 
+# Sections of חושן משפט by siman (from Sefaria's index of the Shulchan Arukh).
+# Used when an episode title gives only the part name ("חושן משפט, סימן עא").
+HM_SECTIONS = [
+    (1, 27, "דיינים"), (28, 38, "עדות"), (39, 74, "הלואה"), (75, 106, "טוען ונטען"),
+    (107, 110, "גביית חוב מהיתומים"), (111, 116, "גביית חוב מנכסים משועבדים"),
+    (117, 120, "אפותיקי"), (121, 121, "העושה שליח לגבות חובו"), (122, 128, "הרשאה"),
+    (129, 152, "ערב"), (153, 156, "נזקי שכנים"), (157, 170, "שותפים בקרקע"),
+    (171, 175, "חלוקת שותפות ומצרנות"), (176, 181, "שותפים"), (182, 226, "שלוחין"),
+    (227, 240, "אונאה ומקח טעות"), (241, 249, "מתנה"), (250, 258, "מתנת שכיב מרע"),
+    (259, 271, "אבידה ומציאה"), (272, 272, "פריקה וטעינה"), (273, 275, "הפקר ונכסי הגר"),
+    (276, 289, "נחלות"), (290, 290, "אפוטרופוס"), (291, 302, "פקדון"), (303, 305, "שומר שכר"),
+    (306, 306, "אומנים"), (307, 319, "שוכר"), (320, 330, "חכירות וקבלנות"),
+    (331, 347, "שכירות פועלים"), (348, 358, "גניבה"), (359, 377, "גזילה"), (378, 387, "נזיקין"),
+    (388, 388, "מאבד ממון חבירו ומוסר"), (389, 419, "נזקי ממון"), (420, 427, "חובל בחבירו"),
+]
+PART_SECTIONS = {"hm": HM_SECTIONS}
+
+
+def section_for(part, siman):
+    for lo, hi, name in PART_SECTIONS.get(part, []):
+        if lo <= siman <= hi:
+            return name
+    return None
+
+
 HEB = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9,
        "י": 10, "כ": 20, "ך": 20, "ל": 30, "מ": 40, "ם": 40, "נ": 50, "ן": 50,
        "ס": 60, "ע": 70, "פ": 80, "ף": 80, "צ": 90, "ץ": 90, "ק": 100,
@@ -227,9 +252,12 @@ def build(episodes, videos, settings=None):
             lid += f'-{ep["piece"]}'
         while lid in by_key:
             lid += "b"
+        topic = ep["topic"]
+        if topic.strip() == PARTS[ep["part"]]["name"]:  # title gave only the part name
+            topic = section_for(ep["part"], ep["from"]) or topic
         lesson = {
             "id": lid, "part": ep["part"], "from": ep["from"], "to": ep["to"],
-            "piece": ep["piece"], "topic": ep["topic"], "label": ep["label"],
+            "piece": ep["piece"], "topic": topic, "label": ep["label"],
             "ep": ep["ep"], "date": ep["date"],
             "audio": [{"url": ep["audio"], "dur": ep["dur"]}] if ep["audio"] else [],
             "video": [], "extra": [],
