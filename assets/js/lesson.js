@@ -79,11 +79,28 @@
 
   // continuation clips (video) and extra audio parts
   lesson.extra.forEach((x, i) => {
-    main.append(el('div', { class: 'extra' },
-      el('div', { class: 'extra__icon' }, icon('play')),
-      el('div', { class: 'extra__body' }, el('div', { class: 'extra__title' }, lesson.extra.length > 1 ? 'המשך השיעור (' + (i + 1) + ')' : 'המשך השיעור'),
-        el('div', { class: 'extra__sub' }, 'קטע השלמה' + (x.dur ? ' · ' + fmtDur(x.dur) : ''))),
-      el('a', { href: 'https://www.youtube.com/watch?v=' + x.yt, target: '_blank', rel: 'noopener', style: 'font-weight:700;text-decoration:none' }, 'לצפייה')));
+    const title = lesson.extra.length > 1 ? 'המשך השיעור (' + (i + 1) + ')' : 'המשך השיעור';
+    const slot = el('div', { class: 'extra__player', hidden: true });
+    const toggle = el('button', { class: 'extra__btn', type: 'button', 'aria-expanded': 'false' }, 'לצפייה כאן');
+    toggle.addEventListener('click', () => {
+      const opening = slot.hidden;
+      slot.hidden = !opening;
+      toggle.setAttribute('aria-expanded', String(opening));
+      toggle.textContent = opening ? 'סגירה' : 'לצפייה כאן';
+      if (opening && !slot.firstChild) {
+        slot.append(el('div', { class: 'player' }, el('iframe', {
+          src: 'https://www.youtube-nocookie.com/embed/' + x.yt + '?autoplay=1&rel=0&modestbranding=1&hl=he',
+          title: title, allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen', allowfullscreen: true })));
+      }
+      if (!opening) slot.innerHTML = '';
+    });
+    main.append(el('div', { class: 'extra extra--video' },
+      el('div', { class: 'extra__row' },
+        el('div', { class: 'extra__icon' }, icon('play')),
+        el('div', { class: 'extra__body' }, el('div', { class: 'extra__title' }, title),
+          el('div', { class: 'extra__sub' }, 'קטע השלמה' + (x.dur ? ' · ' + fmtDur(x.dur) : ''))),
+        toggle),
+      slot));
   });
   lesson.audio.slice(1).forEach((a, i) => {
     main.append(el('div', { class: 'extra' },
