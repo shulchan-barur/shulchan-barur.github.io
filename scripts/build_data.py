@@ -38,18 +38,16 @@ TOPIC_PART = {
     "חושן משפט": "hm",
     "יורה דעה": "yd",
     "אבן העזר": "eh",
-    "שחיטה": "yd",
-    "טריפות": "yd",
-    "בשר בחלב": "yd",
-    "תערובות": "yd",
-    "מליחה": "yd",
-    "עבודה זרה": "yd",
-    "נדה": "yd",
-    "אבלות": "yd",
-    "צדקה": "yd",
-    "קידושין": "eh",
-    "כתובות": "eh",
-    "גיטין": "eh",
+    # יורה דעה topics
+    "שחיטה": "yd", "טריפות": "yd", "בשר בחלב": "yd", "תערובות": "yd",
+    "מליחה": "yd", "איסור והיתר": "yd", "יין נסך": "yd", "בישול עכו": "yd",
+    "הכשר כלים": "yd", "טבילת כלים": "yd", "עבודה זרה": "yd", "ריבית": "yd",
+    "נדרים": "yd", "כיבוד אב": "yd", "תלמוד תורה": "yd", "צדקה": "yd",
+    "גרים": "yd", "ספר תורה": "yd", "מזוזה": "yd", "שילוח הקן": "yd",
+    "כלאים": "yd", "שעטנז": "yd", "פדיון בכור": "yd", "ביקור חולים": "yd",
+    "אבלות": "yd", "נדה": "yd", "מקוואות": "yd",
+    # אבן העזר topics
+    "קידושין": "eh", "כתובות": "eh", "גיטין": "eh", "יבום": "eh", "חליצה": "eh",
 }
 
 HEB = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9,
@@ -217,7 +215,8 @@ def merge_youtube_rss(videos, xml_bytes):
 
 
 # ---------------------------------------------------------------- build
-def build(episodes, videos):
+def build(episodes, videos, settings=None):
+    settings = settings or {}
     lessons = []
     by_key = {}
     for ep in episodes:
@@ -277,15 +276,20 @@ def build(episodes, videos):
                 covered.update(range(l["from"], min(l["to"], PARTS[p]["total"]) + 1))
         progress[p] = {"name": PARTS[p]["name"], "total": PARTS[p]["total"], "learned": len(covered)}
 
-    newest = max((e for e in episodes if e["date"] and not e["cont"]),
-                 key=lambda e: (e["date"], e["ep"] or 0), default=None)
+    # "השיעור החדש": the furthest lesson in the part currently being learned
+    # (data/settings.json -> current_part). Upload dates are not reliable,
+    # because older lessons are sometimes uploaded in bulk.
     latest_id = None
-    if newest:
-        key = f'{newest["part"]}-{newest["from"]}-{newest["to"]}'
-        if newest["piece"]:
-            key += f'-{newest["piece"]}'
-        latest_id = key
-    return {"parts": progress, "latest": latest_id, "lessons": lessons}
+    current = settings.get("current_part")
+    in_part = [l for l in lessons if l["part"] == current]
+    if in_part:
+        latest_id = max(in_part, key=lambda l: (l["to"], l["from"], l["piece"] or 0))["id"]
+    else:
+        newest = max((e for e in episodes if e["date"] and not e["cont"]),
+                     key=lambda e: (e["date"], e["ep"] or 0), default=None)
+        if newest:
+            latest_id = f'{newest["part"]}-{newest["from"]}-{newest["to"]}' + (f'-{newest["piece"]}' if newest["piece"] else "")
+    return {"parts": progress, "latest": latest_id, "current_part": current, "lessons": lessons}
 
 
 def main():
@@ -307,7 +311,10 @@ def main():
     episodes = parse_podcast(pod_xml) if pod_xml else []
     print(f"podcast: {len(episodes)} episode(s)")
 
-    data = build(episodes, videos)
+    settings_path = DATA / "settings.json"
+    settings = json.loads(settings_path.read_text(encoding="utf-8")) if settings_path.exists() else {}
+    data = build(episodes, videos, settings)
+    print(f"latest: {data['latest']}")
     out = DATA / "lessons.json"
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"lessons: {len(data['lessons'])} -> {out}")
