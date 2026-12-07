@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>שיעור · שולחן ברור</title>
+<meta name="description" content="שיעור בשולחן ערוך עם הרב אילן משה מארק, עם טקסט השולחן ערוך והמפרשים לצד השיעור.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="banner">
+  <img class="banner__bg" src="assets/img/open-book-1864.jpg" alt="" style="object-position:center 40%;opacity:.18">
+  <svg class="banner__pattern" aria-hidden="true"><defs><pattern id="star" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z" fill="none" stroke="#D9B26F" stroke-width="1"/><circle cx="32" cy="32" r="6" fill="none" stroke="#D9B26F" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="4" fill="none" stroke="#D9B26F" stroke-width="1.5" transform="rotate(45 20 20)"/><text x="20" y="27" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="20" font-weight="900" fill="#D9B26F">ש</text></svg>
+        <span class="brand__name" style="font-size:22px">שולחן ברור</span>
+      </a>
+      <form class="topsearch" action="./" method="get" role="search">
+        <label for="tq" class="sr-only">מעבר לסימן או חיפוש</label>
+        <input id="tq" name="q" type="search" placeholder="מעבר לסימן או חיפוש…">
+        <button type="submit" aria-label="חיפוש"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      </form>
+    </div>
+    <nav class="crumbs" aria-label="פירורי לחם" id="crumbs"><a href="./">דף הבית</a></nav>
+    <div class="lhead">
+      <div>
+        <h1 id="ltitle">טוען שיעור…</h1>
+        <div class="lhead__meta" id="lmeta"></div>
+      </div>
+      <div class="lnav" id="lnav"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="lesson">
+    <div class="lesson__main" id="lmain"></div>
+    <aside class="lesson__side" aria-label="טקסט השולחן ערוך">
+      <div class="panel">
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" id="tabText" aria-selected="true" aria-controls="textPane">שולחן ערוך</button>
+          <button class="tab" role="tab" id="tabComm" aria-selected="false" aria-controls="textPane">מפרשים</button>
+        </div>
+        <div class="simanim" id="simanim" role="group" aria-label="בחירת סימן"></div>
+        <div class="text" id="textPane" role="tabpanel"><div class="loading">טוען טקסט…</div></div>
+        <div class="panel__foot" id="credit">הטקסט מתוך <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  שולחן ברור · לימוד כל השולחן ערוך בשנה עם הרב אילן משה מארק<br>
+  <small>טקסט השולחן ערוך והמפרשים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a> · רקע: יורה דעה, למברג תרכ״ד, צילום Jacek Proszyk (CC0)</small>
+</footer>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/lesson.js"></script>
+</body>
+</html>

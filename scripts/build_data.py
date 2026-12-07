@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Build data/lessons.json for the שולחן ברור site.
+
+Sources:
+  * Podcast RSS (Spotify for Creators / anchor.fm) - audio for every lesson.
+  * data/youtube.json - known YouTube videos (seeded once, then kept up to
+    date from the channel's public RSS feed, which lists the newest ~15).
+
+Run:  python3 scripts/build_data.py            (fetch feeds, write files)
+      python3 scripts/build_data.py --offline  (skip network, use cached feeds)
+"""
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+PODCAST_RSS = "https://anchor.fm/s/11b180260/podcast/rss"
+YOUTUBE_CHANNEL_ID = "UCBBsPvriE4E1w8GIpulx6mw"
+YOUTUBE_RSS = f"https://www.youtube.com/feeds/videos.xml?channel_id={YOUTUBE_CHANNEL_ID}"
+
+PARTS = {
+    "oc": {"name": "אורח חיים", "total": 697},
+    "yd": {"name": "יורה דעה", "total": 403},
+    "eh": {"name": "אבן העזר", "total": 178},
+    "hm": {"name": "חושן משפט", "total": 427},
+}
+PART_ORDER = ["oc", "yd", "eh", "hm"]
+
+# Topic words in an episode title that tell which part it belongs to.
+# Anything not listed is treated as אורח חיים. Add new topics here when the
+# rav starts a new section (e.g. a new יורה דעה topic).
+TOPIC_PART = {
+    "חושן משפט": "hm",
+    "יורה דעה": "yd",
+    "אבן העזר": "eh",
+    "שחיטה": "yd",
+    "טריפות": "yd",
+    "בשר בחלב": "yd",
+    "תערובות": "yd",
+    "מליחה": "yd",
+    "עבודה זרה": "yd",
+    "נדה": "yd",
+    "אבלות": "yd",
+    "צדקה": "yd",
+    "קידושין": "eh",
+    "כתובות": "eh",
+    "גיטין": "eh",
+}
+
+HEB = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9,
+       "י": 10, "כ": 20, "ך": 20, "ל": 30, "מ": 40, "ם": 40, "נ": 50, "ן": 50,
+       "ס": 60, "ע": 70, "פ": 80, "ף": 80, "צ": 90, "ץ": 90, "ק": 100,
+       "ר": 200, "ש": 300, "ת": 400}
+NON_NUMERAL_WORDS = {"סימן", "סימנים", "אמצע", "מאמצע", "באמצע", "עד", "הסוף",
+                     "המשך", "חלק"}
+
+
+def heb_to_int(word):
+    word = re.sub(r"[\"'״׳]", "", word)
+    if not word or any(ch not in HEB for ch in word):
+        return None
+    return sum(HEB[ch] for ch in word)
+
+
+def to_heb(n):
+    """Integer -> Hebrew numeral (no geresh), with טו/טז convention."""
+    out = ""
+    for value, letter in ((400, "ת"), (300, "ש"), (200, "ר"), (100, "ק")):
+        while n >= value:
+            out += letter
+            n -= value
+    if n == 15:
+        return out + "טו"
+    if n == 16:
+        return out + "טז"
+    for value, letter in ((90, "צ"), (80, "פ"), (70, "ע"), (60, "ס"), (50, "נ"),
+                          (40, "מ"), (30, "ל"), (20, "כ"), (10, "י")):
+        if n >= value:
+            out += letter
+            n -= value
+            break
+    for value, letter in ((9, "ט"), (8, "ח"), (7, "ז"), (6, "ו"), (5, "ה"),
+                          (4, "ד"), (3, "ג"), (2, "ב"), (1, "א")):
+        if n >= value:
+            out += letter
+            break
+    return out
+
+
+def parse_range(text):
+    """Return (from, to) simanim found in a range text, or (None, None)."""
+    text = re.sub(r"\(.*?\)", " ", text)
+    tokens = re.split(r"[\s\-–־,]+", text)
+    nums = []
+    for tok in tokens:
+        tok = tok.strip()
+        if not tok or tok in NON_NUMERAL_WORDS:
+            continue
+        for prefix in ("מ", "ב"):
+            # "מאמצע", "באמצע" already filtered; strip a stray prefix only if
+            # the rest is a word we ignore.
+            if tok.startswith(prefix) and tok[1:] in NON_NUMERAL_WORDS:
+                tok = ""
+        if not tok:
+            continue
+        val = heb_to_int(tok)
+        if val:
+            nums.append(val)
+    if not nums:
+        return None, None
+    return nums[0], nums[-1]
+
+
+def detect_part(title):
+    for word, part in TOPIC_PART.items():
+        if word in title:
+            return part
+    return "oc"
+
+
+def hms_to_seconds(s):
+    parts = [int(p) for p in s.strip().split(":") if p.strip().isdigit()]
+    secs = 0
+    for p in parts:
+        secs = secs * 60 + p
+    return secs
+
+
+def fetch(url, cache_name, offline):
+    cache = DATA / "cache" / cache_name
+    if not offline:
+        req = urllib.request.Request(url, headers={"User-Agent": "shulchan-barur-site/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            body = r.read()
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(body)
+        return body
+    return cache.read_bytes() if cache.exists() else None
+
+
+# ---------------------------------------------------------------- podcast
+def parse_podcast(xml_bytes):
+    ns = {"itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd"}
+    root = ET.fromstring(xml_bytes)
+    episodes = []
+    for item in root.iter("item"):
+        title = (item.findtext("title") or "").strip()
+        m = re.match(r"פרק\s+(\d+)\s*:\s*(.+)", title)
+        num = int(m.group(1)) if m else None
+        rest = m.group(2) if m else title
+        # "<topic>, סימן/סימנים <range>"
+        m2 = re.search(r"סימ(?:ן|נים)\s", rest)
+        if m2:
+            topic = rest[:m2.start()].rstrip(" ,")
+            range_text = rest[m2.end():].strip()
+        else:
+            topic, range_text = rest, ""
+        frm, to = parse_range(range_text)
+        if frm is None:
+            continue
+        if to < frm:
+            frm, to = to, frm
+        piece = re.search(r"\(חלק\s*(\d+)\)", rest)
+        enclosure = item.find("enclosure")
+        pub = item.findtext("pubDate")
+        episodes.append({
+            "ep": num,
+            "title": title,
+            "topic": topic,
+            "label": range_text,
+            "part": detect_part(rest),
+            "from": frm,
+            "to": to,
+            "piece": int(piece.group(1)) if piece else None,
+            "cont": "המשך" in range_text,
+            "audio": enclosure.get("url") if enclosure is not None else None,
+            "dur": hms_to_seconds(item.findtext("itunes:duration", default="0", namespaces=ns)),
+            "date": parsedate_to_datetime(pub).isoformat() if pub else None,
+        })
+    return episodes
+
+
+# ---------------------------------------------------------------- youtube
+def parse_youtube_title(title):
+    """'... | סימן תרצא - תרצז המשך' -> (from, to, is_continuation)."""
+    t = title.split("|")[-1]
+    cont = "המשך" in t
+    frm, to = parse_range(t.replace("סימן", " "))
+    return frm, to, cont
+
+
+def merge_youtube_rss(videos, xml_bytes):
+    ns = {"a": "http://www.w3.org/2005/Atom",
+          "yt": "http://www.youtube.com/xml/schemas/2015"}
+    root = ET.fromstring(xml_bytes)
+    known = {v["id"] for v in videos}
+    added = 0
+    for entry in root.findall("a:entry", ns):
+        vid = entry.findtext("yt:videoId", namespaces=ns)
+        title = entry.findtext("a:title", namespaces=ns) or ""
+        if not vid or vid in known:
+            continue
+        frm, to, cont = parse_youtube_title(title)
+        if frm is None:
+            continue
+        videos.insert(0, {"id": vid, "title": title.split("|")[-1].strip(),
+                          "dur": None, "from": min(frm, to), "to": max(frm, to),
+                          "cont": cont, "part": "oc",
+                          "date": entry.findtext("a:published", namespaces=ns)})
+        added += 1
+    return added
+
+
+# ---------------------------------------------------------------- build
+def build(episodes, videos):
+    lessons = []
+    by_key = {}
+    for ep in episodes:
+        if ep["cont"]:
+            continue
+        lid = f'{ep["part"]}-{ep["from"]}-{ep["to"]}'
+        if ep["piece"]:
+            lid += f'-{ep["piece"]}'
+        while lid in by_key:
+            lid += "b"
+        lesson = {
+            "id": lid, "part": ep["part"], "from": ep["from"], "to": ep["to"],
+            "piece": ep["piece"], "topic": ep["topic"], "label": ep["label"],
+            "ep": ep["ep"], "date": ep["date"],
+            "audio": [{"url": ep["audio"], "dur": ep["dur"]}] if ep["audio"] else [],
+            "video": [], "extra": [],
+        }
+        by_key[lid] = lesson
+        lessons.append(lesson)
+    # podcast continuation episodes -> extra audio on the matching lesson
+    for ep in episodes:
+        if ep["cont"]:
+            key = f'{ep["part"]}-{ep["from"]}-{ep["to"]}'
+            if key in by_key and ep["audio"]:
+                by_key[key]["audio"].append({"url": ep["audio"], "dur": ep["dur"]})
+
+    # YouTube: attach to lesson with same range, else create a video-only lesson
+    for v in sorted(videos, key=lambda x: x.get("cont", False)):
+        key = f'{v.get("part", "oc")}-{v["from"]}-{v["to"]}'
+        target = by_key.get(key)
+        item = {"yt": v["id"], "dur": v.get("dur")}
+        if target:
+            (target["extra"] if (v.get("cont") or target["video"]) else target["video"]).append(item)
+        elif not v.get("cont"):
+            lesson = {"id": key, "part": v.get("part", "oc"), "from": v["from"], "to": v["to"],
+                      "piece": None, "topic": "", "label": f'{to_heb(v["from"])}-{to_heb(v["to"])}'
+                      if v["from"] != v["to"] else to_heb(v["from"]),
+                      "ep": None, "date": v.get("date"), "audio": [], "video": [item], "extra": []}
+            by_key[key] = lesson
+            lessons.append(lesson)
+    for v in videos:  # continuations whose main lesson was created above
+        if v.get("cont"):
+            key = f'{v.get("part", "oc")}-{v["from"]}-{v["to"]}'
+            target = by_key.get(key)
+            item = {"yt": v["id"], "dur": v.get("dur")}
+            if target and item not in target["extra"]:
+                target["extra"].append(item)
+
+    lessons.sort(key=lambda l: (PART_ORDER.index(l["part"]), l["from"], l["piece"] or 0, l["to"]))
+
+    # progress: union of covered simanim per part
+    progress = {}
+    for p in PART_ORDER:
+        covered = set()
+        for l in lessons:
+            if l["part"] == p:
+                covered.update(range(l["from"], min(l["to"], PARTS[p]["total"]) + 1))
+        progress[p] = {"name": PARTS[p]["name"], "total": PARTS[p]["total"], "learned": len(covered)}
+
+    newest = max((e for e in episodes if e["date"] and not e["cont"]),
+                 key=lambda e: (e["date"], e["ep"] or 0), default=None)
+    latest_id = None
+    if newest:
+        key = f'{newest["part"]}-{newest["from"]}-{newest["to"]}'
+        if newest["piece"]:
+            key += f'-{newest["piece"]}'
+        latest_id = key
+    return {"parts": progress, "latest": latest_id, "lessons": lessons}
+
+
+def main():
+    offline = "--offline" in sys.argv
+    yt_path = DATA / "youtube.json"
+    videos = json.loads(yt_path.read_text(encoding="utf-8"))
+
+    try:
+        yt_xml = fetch(YOUTUBE_RSS, "youtube.xml", offline)
+        if yt_xml:
+            added = merge_youtube_rss(videos, yt_xml)
+            if added:
+                yt_path.write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"youtube: {added} new video(s)")
+    except Exception as exc:  # keep building with what we have
+        print(f"youtube feed skipped: {exc}")
+
+    pod_xml = fetch(PODCAST_RSS, "podcast.xml", offline)
+    episodes = parse_podcast(pod_xml) if pod_xml else []
+    print(f"podcast: {len(episodes)} episode(s)")
+
+    data = build(episodes, videos)
+    out = DATA / "lessons.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"lessons: {len(data['lessons'])} -> {out}")
+    for p in PART_ORDER:
+        print(f"  {data['parts'][p]['name']}: {data['parts'][p]['learned']}/{data['parts'][p]['total']}")
+
+
+if __name__ == "__main__":
+    main()

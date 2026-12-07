@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>שולחן ברור · שולחן ערוך כסדרו עם הרב אילן משה מארק</title>
+<meta name="description" content="לימוד כל השולחן ערוך בשנה עם הרב אילן משה מארק: שיעורי וידאו ושמע לפי סימנים, עם טקסט השולחן ערוך והמפרשים לצד כל שיעור.">
+<meta property="og:title" content="שולחן ברור · לימוד כל השולחן ערוך בשנה">
+<meta property="og:description" content="שיעורי הרב אילן משה מארק בשולחן ערוך כסדרו, סימן אחר סימן.">
+<meta property="og:image" content="https://shulchan-barur.github.io/assets/img/title-page-1574.jpg">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="banner">
+  <img class="banner__bg" src="assets/img/open-book-1864.jpg" alt="">
+  <svg class="banner__pattern" aria-hidden="true"><defs><pattern id="star" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z" fill="none" stroke="#D9B26F" stroke-width="1"/><circle cx="32" cy="32" r="6" fill="none" stroke="#D9B26F" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="4" fill="none" stroke="#D9B26F" stroke-width="1.5" transform="rotate(45 20 20)"/><text x="20" y="27" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="20" font-weight="900" fill="#D9B26F">ש</text></svg>
+        <span class="brand__name">שולחן ברור</span>
+      </a>
+      <nav class="nav" aria-label="ניווט ראשי">
+        <a href="#latest">השיעור החדש</a>
+        <a href="#parts">ארבעת החלקים</a>
+        <a href="#archive">כל השיעורים</a>
+        <a href="#rav">על הרב</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div class="hero__text">
+        <div class="pill">הרב אילן משה מארק · לימוד כל השולחן ערוך בשנה</div>
+        <h1>כל השולחן ערוך.<br><span>סימן אחר סימן.</span></h1>
+        <p>לימוד כסדר, מאורח חיים ועד חושן משפט, בקצב של הרב. מצטרפים מכל מקום ומכל סימן, בווידאו או בהאזנה, עם טקסט השולחן ערוך לצד כל שיעור.</p>
+        <div class="btns">
+          <a class="btn btn--gold" href="#latest"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="transform:scaleX(-1)"><path d="M6 3v18l15-9z"/></svg>לשיעור החדש</a>
+          <a class="btn btn--ghost-light" href="#archive">חיפוש בארכיון</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__paper" aria-hidden="true"></div>
+        <figure class="hero__figure">
+          <img src="assets/img/title-page-1574.jpg" width="607" height="1065" alt="שער ספר שולחן ערוך, דפוס ונציה של״ד (1574)">
+          <figcaption>שער השולחן ערוך · ונציה, של״ד</figcaption>
+        </figure>
+        <div class="badge" aria-hidden="true"><b>1,705</b><span>סימנים</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="curve" aria-hidden="true" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 70 C 360 0, 1080 0, 1440 70 Z" fill="#F3EDE1"/></svg>
+</header>
+
+<main class="wrap">
+
+  <section id="latest" class="latest" aria-live="polite">
+    <div class="latest__media" id="latestMedia"><div class="player"></div></div>
+    <div class="latest__info">
+      <div class="kicker">השיעור החדש</div>
+      <h2 id="latestTitle">טוען…</h2>
+      <p id="latestTopic"></p>
+      <div class="btns" id="latestBtns"></div>
+    </div>
+  </section>
+
+  <section class="progress" aria-labelledby="progressTitle">
+    <svg class="ring" role="img" id="ring" aria-label="הסימנים שנלמדו" width="230" height="230" viewBox="0 0 230 230">
+      <circle cx="115" cy="115" r="92" fill="none" stroke="#E9DFCB" stroke-width="18"/>
+      <circle id="ringFill" cx="115" cy="115" r="92" fill="none" stroke="#8C5A1E" stroke-width="18" stroke-dasharray="0 999" transform="rotate(-90 115 115)" stroke-linecap="round"/>
+      <text id="ringPct" x="115" y="114" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="46" font-weight="900" fill="#1B2233">–</text>
+      <text x="115" y="142" text-anchor="middle" font-family="Heebo, sans-serif" font-size="15" fill="#4A5166">מהסימנים נלמדו</text>
+    </svg>
+    <div class="progress__body">
+      <h2 class="h2" id="progressTitle">איפה אנחנו עומדים</h2>
+      <p id="progressText">כל סימן שנלמד ועלה לאתר מצטרף למדד.</p>
+      <div class="bars" id="bars"></div>
+    </div>
+  </section>
+
+  <section id="parts" class="section">
+    <div class="center">
+      <svg class="ornament" aria-hidden="true" width="120" height="16" viewBox="0 0 120 16"><path d="M0 8 H48 M72 8 H120" stroke="#C9A35C" stroke-width="1"/><path d="M60 1 L67 8 L60 15 L53 8 Z" fill="#C9A35C"/></svg>
+      <h2 class="h2">ארבעת החלקים</h2>
+    </div>
+    <div class="parts" id="partCards"></div>
+  </section>
+
+  <section id="archive" class="section">
+    <div class="archive__head">
+      <h2 class="h2">כל השיעורים</h2>
+      <form class="search" id="searchForm" role="search">
+        <label for="q" class="sr-only">חיפוש שיעור</label>
+        <input id="q" type="search" placeholder="סימן (למשל קכח), נושא או חלק" autocomplete="off">
+        <button type="submit">חיפוש</button>
+      </form>
+    </div>
+    <div class="chips" id="partChips" role="group" aria-label="סינון לפי חלק"></div>
+    <div id="results"></div>
+  </section>
+
+  <section id="rav" class="section about">
+    <div class="shelf" aria-hidden="true">
+      <div class="shelf__title">ארון הספרים</div>
+      <div class="book" style="width:38px;height:210px;background:#5E3B10"><span>טור</span></div>
+      <div class="book" style="width:50px;height:250px;background:#8C5A1E"><span>שולחן ערוך</span></div>
+      <div class="book" style="width:46px;height:230px;background:#2F3A52"><span>משנה ברורה</span></div>
+      <div class="book" style="width:34px;height:190px;background:#6B4A23"><span>ש״ך</span></div>
+      <div class="book" style="width:34px;height:200px;background:#3D4A66"><span>ט״ז</span></div>
+      <div class="book" style="width:44px;height:240px;background:#7A5226"><span>מגן אברהם</span></div>
+      <div class="book" style="width:40px;height:215px;background:#46526E"><span>באר הגולה</span></div>
+      <div class="shelf__board"></div>
+    </div>
+    <div class="about__text">
+      <div class="kicker">על הרב</div>
+      <h2>הרב אילן משה מארק</h2>
+      <p><strong>לימוד כל השולחן ערוך בשנה.</strong> הרב מנגיש לכלל עם ישראל את השולחן ערוך בצורה יוצאת דופן, נעימה וברורה.</p>
+      <p>השיעורים נאמרים כסדר, סימן אחר סימן, ועולים לאתר בווידאו ובשמע. לצד כל שיעור מופיע טקסט השולחן ערוך עם המפרשים, כדי ללמוד בעיון יחד עם הרב.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2>כל שיעור חדש מגיע אליכם</h2>
+      <p>הרשמה לערוץ היוטיוב או לפודקאסט, ותקבלו התראה על כל שיעור שעולה.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn--cream" href="https://www.youtube.com/@Yanai_C" target="_blank" rel="noopener">ערוץ היוטיוב</a>
+      <a class="btn btn--outline-cream" href="https://open.spotify.com/show/7yI4ZFXzVXXzbGgMYFyiuz" target="_blank" rel="noopener">פודקאסט בספוטיפיי</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  שולחן ברור · לימוד כל השולחן ערוך בשנה עם הרב אילן משה מארק<br>
+  <small>טקסט השולחן ערוך והמפרשים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a> (נחלת הכלל) · תמונות מוויקישיתוף: שער שולחן ערוך, ונציה של״ד (נחלת הכלל) · יורה דעה, למברג תרכ״ד, צילום Jacek Proszyk (CC0)</small>
+</footer>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "sTDbWEMK5bc",
+  "title": "סימן תרפה - תרצ",
+  "dur": 2666,
+  "from": 685,
+  "to": 690,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "aFG72ISEjgI",
+  "title": "סימן תרצא - תרצז",
+  "dur": 2639,
+  "from": 691,
+  "to": 697,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "gXV7tYgJc94",
+  "title": "סימן תרע - תרעא",
+  "dur": 1225,
+  "from": 670,
+  "to": 671,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "zQBNzvC4JjM",
+  "title": "סימן תרעב - תרעד",
+  "dur": 2806,
+  "from": 672,
+  "to": 684,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "LqMxIxHT8bA",
+  "title": "סימן תקסא - תקסח המשך",
+  "dur": 71,
+  "from": 561,
+  "to": 568,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "bCyGB8_UdzI",
+  "title": "סימן תקסח - תקעו",
+  "dur": 2860,
+  "from": 568,
+  "to": 576,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "WMS63xoxfRE",
+  "title": "סימן תקסח - תקעו המשך",
+  "dur": 42,
+  "from": 568,
+  "to": 576,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "pedZNCxfXF4",
+  "title": "סימן תקעו - תקפ",
+  "dur": 1597,
+  "from": 576,
+  "to": 580,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "U_GeDGIyZ34",
+  "title": "סימן תקז - תקיג",
+  "dur": 2860,
+  "from": 507,
+  "to": 513,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "d_mV1OWSbLI",
+  "title": "סימן תצט - תקו",
+  "dur": 2860,
+  "from": 499,
+  "to": 506,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "PUWJRh5GQh8",
+  "title": "סימן תקיד - תקכב",
+  "dur": 2860,
+  "from": 514,
+  "to": 522,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "vwpUyZhr27E",
+  "title": "סימן תקמה - תקמח",
+  "dur": 2860,
+  "from": 545,
+  "to": 548,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "6Cf8sU1_lng",
+  "title": "סימן תקכג - תקכט",
+  "dur": 2601,
+  "from": 523,
+  "to": 529,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "mTVI0WaJ_Dg",
+  "title": "סימן תקלז - תקמד",
+  "dur": 2576,
+  "from": 537,
+  "to": 544,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ll1cD_5sIog",
+  "title": "סימן תצה - תצח",
+  "dur": 2861,
+  "from": 495,
+  "to": 498,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "zzzAfa9p6GU",
+  "title": "סימן תעח - תצד",
+  "dur": 2656,
+  "from": 478,
+  "to": 494,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "txy3rgDq98c",
+  "title": "סימן תקסא - תקסח",
+  "dur": 2860,
+  "from": 561,
+  "to": 568,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "e-r8IQ4Jm44",
+  "title": "סימן תקז - תקיג המשך",
+  "dur": 344,
+  "from": 507,
+  "to": 513,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "DqfMyvkqxeg",
+  "title": "סימן תצט - תקו המשך",
+  "dur": 397,
+  "from": 499,
+  "to": 506,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "TFbWTQBnDEA",
+  "title": "סימן תקמה - תקמח  המשך",
+  "dur": 11,
+  "from": 545,
+  "to": 548,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "3Sq43MixS7A",
+  "title": "סימן תקיד - תקכב המשך",
+  "dur": 72,
+  "from": 514,
+  "to": 522,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "zllVnGx9WGc",
+  "title": "סימן תצה - תצח המשך",
+  "dur": 274,
+  "from": 495,
+  "to": 498,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "n4dn23Zm0ZA",
+  "title": "סימן תנ - תנב",
+  "dur": 2862,
+  "from": 450,
+  "to": 452,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "TmUfi9dN0pI",
+  "title": "סימן תכט - תלח",
+  "dur": 2861,
+  "from": 429,
+  "to": 438,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Cb_v7KRra0o",
+  "title": "סימן תנג - תסא",
+  "dur": 2862,
+  "from": 453,
+  "to": 461,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "8Qcj-vetwh8",
+  "title": "סימן תמה - תמט",
+  "dur": 2816,
+  "from": 445,
+  "to": 449,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "tPsj5y7_KGw",
+  "title": "סימן תסב - תסח",
+  "dur": 2760,
+  "from": 462,
+  "to": 468,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "WL9woeZtYcY",
+  "title": "סימן תיז - תכח",
+  "dur": 2861,
+  "from": 417,
+  "to": 428,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "TSAeyfUU-k0",
+  "title": "סימן תסט - תעז",
+  "dur": 2857,
+  "from": 469,
+  "to": 477,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "G_iqK0qDImY",
+  "title": "סימן תלט - תמד המשך",
+  "dur": 1835,
+  "from": 439,
+  "to": 444,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "MZ6mLiXG7Mw",
+  "title": "סימן תלט - תמד",
+  "dur": 1000,
+  "from": 439,
+  "to": 444,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "hpMGxjoBJVo",
+  "title": "סימן תנג - תסא המשך",
+  "dur": 313,
+  "from": 453,
+  "to": 461,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "YXRocBTWTkQ",
+  "title": "סימן תיז - תכח המשך",
+  "dur": 577,
+  "from": 417,
+  "to": 428,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "7uZ0QH3GtRo",
+  "title": "סימן תנ - תנב המשך",
+  "dur": 129,
+  "from": 450,
+  "to": 452,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "shu921oJjI0",
+  "title": "סימן תכט - תלח המשך",
+  "dur": 73,
+  "from": 429,
+  "to": 438,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "B-s8xcJ3N1c",
+  "title": "סימן שעב - שעד",
+  "dur": 2428,
+  "from": 372,
+  "to": 374,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "N5O3mKj857Q",
+  "title": "סימן שעד - שפא",
+  "dur": 2861,
+  "from": 374,
+  "to": 381,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "8gO4HB2AIjg",
+  "title": "סימן תט - תטז",
+  "dur": 2696,
+  "from": 409,
+  "to": 416,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "u0zD3_wDq1w",
+  "title": "סימן ת - תח",
+  "dur": 2860,
+  "from": 400,
+  "to": 408,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "AaDPTEJzZy0",
+  "title": "סימן שסז - שעב",
+  "dur": 2736,
+  "from": 367,
+  "to": 372,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "jVT2uOj64TY",
+  "title": "סימן שצו - שצט",
+  "dur": 2861,
+  "from": 396,
+  "to": 399,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "NfsBcwR6Rno",
+  "title": "סימן שפז - שצה",
+  "dur": 2752,
+  "from": 387,
+  "to": 395,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "_aOjCM3Ny9I",
+  "title": "סימן שפב - שפו",
+  "dur": 2830,
+  "from": 382,
+  "to": 386,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "G6VvUWWTcic",
+  "title": "סימן שנז - שס",
+  "dur": 2862,
+  "from": 357,
+  "to": 360,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "i8arHGJavHk",
+  "title": "סימן שסג - שסד",
+  "dur": 2788,
+  "from": 363,
+  "to": 364,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "PQVVnMCe0vM",
+  "title": "סימן  שסא - שסג",
+  "dur": 2510,
+  "from": 361,
+  "to": 363,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "gP7Tih3xbj0",
+  "title": "סימן שסה -שסו",
+  "dur": 2139,
+  "from": 365,
+  "to": 366,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "29WgMexRr8c",
+  "title": "סימן שמח - שנו המשך",
+  "dur": 844,
+  "from": 348,
+  "to": 356,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ofLyZP9n6Ik",
+  "title": "סימן שעד - שפא המשך",
+  "dur": 464,
+  "from": 374,
+  "to": 381,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "K8_fgnpLGJA",
+  "title": "סימן שסג - שסד המשך",
+  "dur": 209,
+  "from": 363,
+  "to": 364,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "MZQZdVTk-Xc",
+  "title": "סימן שנז - שס המשך",
+  "dur": 557,
+  "from": 357,
+  "to": 360,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "lcjjBUiZb9A",
+  "title": "סימן שצו - שצט המשך",
+  "dur": 604,
+  "from": 396,
+  "to": 399,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "oZzRGvhqlUo",
+  "title": "סימן שמח - שנו",
+  "dur": 2862,
+  "from": 348,
+  "to": 356,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "jxXmASGYJaI",
+  "title": "סימן שמב - שמז המשך",
+  "dur": 725,
+  "from": 342,
+  "to": 347,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ZZl8Tzzoias",
+  "title": "סימן שמב - שמז",
+  "dur": 2862,
+  "from": 342,
+  "to": 347,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "avD8RPnVvTI",
+  "title": "סימן תקץ - תקלז המשך",
+  "dur": 122,
+  "from": 530,
+  "to": 537,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "gfOU61eaIU0",
+  "title": "סימן תרנט - תרסט",
+  "dur": 2560,
+  "from": 659,
+  "to": 669,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "X4lLSYAbnkY",
+  "title": "סימן תקץ -  תקלז",
+  "dur": 2861,
+  "from": 530,
+  "to": 537,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ZLl8zRDiLPY",
+  "title": "סימן תרנא - תרנח המשך",
+  "dur": 142,
+  "from": 651,
+  "to": 658,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "mjTo89oAFg8",
+  "title": "סימן תרנא - תרנח",
+  "dur": 2861,
+  "from": 651,
+  "to": 658,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "y1caNx2PZrQ",
+  "title": "סימן תריד - תרכד",
+  "dur": 2860,
+  "from": 614,
+  "to": 624,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "sph7szI8IyA",
+  "title": "סימן תקפז - תרא",
+  "dur": 2861,
+  "from": 587,
+  "to": 601,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "xZ4X9H601EQ",
+  "title": "סימן תרכה - תרכט",
+  "dur": 2860,
+  "from": 625,
+  "to": 629,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "IUBKMCDsBNw",
+  "title": "סימן תרב - תריג",
+  "dur": 2861,
+  "from": 602,
+  "to": 613,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "wmizTsOBPJA",
+  "title": "סימן תרמ - תרמז",
+  "dur": 2860,
+  "from": 640,
+  "to": 647,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "O-MHSSTvVzI",
+  "title": "סימן תקפא - תקפו",
+  "dur": 2861,
+  "from": 581,
+  "to": 586,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "0cHWXcujh4g",
+  "title": "סימן תרמח - תרנא",
+  "dur": 2860,
+  "from": 648,
+  "to": 651,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "L-iZQ_-T56g",
+  "title": "סימן תרל - תרלב",
+  "dur": 2860,
+  "from": 630,
+  "to": 632,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "gBplLKokoMI",
+  "title": "סימן תרלג - תרמ",
+  "dur": 2860,
+  "from": 633,
+  "to": 640,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "fVSzufJmEr4",
+  "title": "סימן תרלג - תרמ המשך",
+  "dur": 717,
+  "from": 633,
+  "to": 640,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "YH_gzswv_qw",
+  "title": "סימן תרמח - תרנא המשך",
+  "dur": 592,
+  "from": 648,
+  "to": 651,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "QF4LKz6PZ68",
+  "title": "סימן תרל - תרלב המשך",
+  "dur": 528,
+  "from": 630,
+  "to": 632,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "x-xR5kTI0zY",
+  "title": "סימן תרב - תריג המשך",
+  "dur": 659,
+  "from": 602,
+  "to": 613,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "04lgZj9tNnI",
+  "title": "סימן תרמ - תרמז המשך",
+  "dur": 63,
+  "from": 640,
+  "to": 647,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "GOEpX3zEnfo",
+  "title": "סימן תרכה - תרכט המשך",
+  "dur": 334,
+  "from": 625,
+  "to": 629,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "m3-ummsLd_Q",
+  "title": "סימן תקפא - תקפו המשך",
+  "dur": 601,
+  "from": 581,
+  "to": 586,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Weqn23_cWJE",
+  "title": "סימן תריד - תרכד המשך",
+  "dur": 127,
+  "from": 614,
+  "to": 624,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "4SKRMpCI84w",
+  "title": "סימן תקפז - תרא המשך",
+  "dur": 595,
+  "from": 587,
+  "to": 601,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "tFtb-kM826Y",
+  "title": "סימן שטז - שיח",
+  "dur": 2861,
+  "from": 316,
+  "to": 318,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "-n2YX5a7nLI",
+  "title": "סימן שכא - שכה",
+  "dur": 2861,
+  "from": 321,
+  "to": 325,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "duclChtbAb0",
+  "title": "סימן שכה - שכח המשך",
+  "dur": 738,
+  "from": 325,
+  "to": 328,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "pHrYs0RaYxU",
+  "title": "סימן שכא - שכה",
+  "dur": 633,
+  "from": 321,
+  "to": 325,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "xd40_9MOCJ8",
+  "title": "סימן שכה - שכח",
+  "dur": 2861,
+  "from": 325,
+  "to": 328,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Vq87J-bgOfI",
+  "title": "סימן שיט - שכא המשך",
+  "dur": 802,
+  "from": 319,
+  "to": 321,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "OcLjF4m5ZaE",
+  "title": "סימן שיח המשך",
+  "dur": 926,
+  "from": 318,
+  "to": 318,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Hm_ZvcRWavY",
+  "title": "סימן שיט - שכא",
+  "dur": 2861,
+  "from": 319,
+  "to": 321,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "NjSgAKETZdE",
+  "title": "סימן שכח - שלא",
+  "dur": 2827,
+  "from": 328,
+  "to": 331,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "q-aV6dWLWRo",
+  "title": "סימן שלב - שלו",
+  "dur": 2861,
+  "from": 332,
+  "to": 336,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "cZcFPRm5nIs",
+  "title": "סימן שכח - שלא המשך",
+  "dur": 950,
+  "from": 328,
+  "to": 331,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Zvc9UvJ8XsQ",
+  "title": "סימן שלז - שדמ",
+  "dur": 589,
+  "from": 337,
+  "to": 344,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "JjIBmTXpxt8",
+  "title": "סימן שלב - שלו המשך",
+  "dur": 593,
+  "from": 332,
+  "to": 336,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "RezKI9ccoVE",
+  "title": "סימן שלז - שדמ",
+  "dur": 597,
+  "from": 337,
+  "to": 344,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "TR9PgmOFJUM",
+  "title": "סימן שח - שי",
+  "dur": 2861,
+  "from": 308,
+  "to": 310,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "5dnkXkO8iYM",
+  "title": "סימן שי - שיג",
+  "dur": 2862,
+  "from": 310,
+  "to": 313,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "L5acV699s9E",
+  "title": "סימן שיד שטז",
+  "dur": 2861,
+  "from": 314,
+  "to": 316,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "gblrBUXT1Zo",
+  "title": "סימן שיד - שטז המשך",
+  "dur": 867,
+  "from": 314,
+  "to": 316,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "RPdf6H0VyD8",
+  "title": "סימן שח",
+  "dur": 2147,
+  "from": 308,
+  "to": 308,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "Ss2KCTf_jlU",
+  "title": "סימן שי - שיג המשך",
+  "dur": 620,
+  "from": 310,
+  "to": 313,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "RuXIxRxu0Yo",
+  "title": "סימן שו - שח",
+  "dur": 1810,
+  "from": 306,
+  "to": 308,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "8IeEjZ2Nss4",
+  "title": "סימן שב - דש",
+  "dur": 2861,
+  "from": 302,
+  "to": 304,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "UfsgrzepGNc",
+  "title": "סימן שו - שח המשך",
+  "dur": 1194,
+  "from": 306,
+  "to": 308,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ZyMWTP1roas",
+  "title": "סימן שח - שי המשך",
+  "dur": 544,
+  "from": 308,
+  "to": 310,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "RP3siKOOs3k",
+  "title": "סימן שא",
+  "dur": 2861,
+  "from": 301,
+  "to": 301,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "aG-VbSwZGzc",
+  "title": "סימן שה",
+  "dur": 1442,
+  "from": 305,
+  "to": 305,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "WOwfvorm5lM",
+  "title": "סימן שב - דש המשך",
+  "dur": 708,
+  "from": 302,
+  "to": 304,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "KziNLdMnD4s",
+  "title": "סימן שא המשך",
+  "dur": 730,
+  "from": 301,
+  "to": 301,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "K6mmvsZsdac",
+  "title": "סימן רמב - רמז המשך",
+  "dur": 1028,
+  "from": 242,
+  "to": 247,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "4-LNS43tOFw",
+  "title": "סימן רמח",
+  "dur": 960,
+  "from": 248,
+  "to": 248,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "J99abdCqggw",
+  "title": "סימן רנג - רנז",
+  "dur": 2209,
+  "from": 253,
+  "to": 257,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "F912uy5uIzI",
+  "title": "סימן רנג - רמז המשך",
+  "dur": 1227,
+  "from": 253,
+  "to": 257,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "xAuj9qvh82s",
+  "title": "סימן רפח - רחצ המשך",
+  "dur": 941,
+  "from": 288,
+  "to": 298,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "V3bj93WPIJ8",
+  "title": "סימן רמב - רמז",
+  "dur": 2827,
+  "from": 242,
+  "to": 247,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "O7mlop-j2LM",
+  "title": "סימן רפח - רחצ",
+  "dur": 2826,
+  "from": 288,
+  "to": 298,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "MPVN2fz4AwI",
+  "title": "סימן רעז - רפז המשך",
+  "dur": 667,
+  "from": 277,
+  "to": 287,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ptl4m16a_BY",
+  "title": "סימן רעז - רפז",
+  "dur": 2828,
+  "from": 277,
+  "to": 287,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "A5vCFzpYPzU",
+  "title": "סימן רעא - רעו המשך",
+  "dur": 889,
+  "from": 271,
+  "to": 276,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "ZFTjT3_Iqt8",
+  "title": "סימן רעא - רעו",
+  "dur": 2829,
+  "from": 271,
+  "to": 276,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "7JIEKe1oGME",
+  "title": "סימן רסד - ער המשך",
+  "dur": 656,
+  "from": 264,
+  "to": 270,
+  "cont": true,
+  "part": "oc",
+  "date": null
+ },
+ {
+  "id": "XiT4zsI0SDY",
+  "title": "סימן רסד - ער",
+  "dur": 2826,
+  "from": 264,
+  "to": 270,
+  "cont": false,
+  "part": "oc",
+  "date": null
+ }
+]

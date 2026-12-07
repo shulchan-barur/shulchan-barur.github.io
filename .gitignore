@@ -1,0 +1,4 @@
+data/cache/
+data/lessons.json
+_site/
+__pycache__/
