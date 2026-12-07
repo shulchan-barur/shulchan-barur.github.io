@@ -81,11 +81,13 @@
   function matchLesson(l, q) {
     q = q.trim();
     if (!q) return true;
-    const cleaned = q.replace(/^סימ(ן|נים)\s*/, '');
-    const n = hebToInt(cleaned);
-    if (n) return n >= l.from && n <= l.to;
     const hay = [PARTS[l.part].name, l.topic, l.label, rangeText(l)].join(' ');
-    return q.split(/\s+/).every((w) => hay.includes(w));
+    const textHit = q.split(/\s+/).every((w) => hay.includes(w));
+    // a single word may also be a siman number ("קכח", "128"); words like "פסח" match both ways
+    const cleaned = q.replace(/^סימ(ן|נים)\s*/, '');
+    const n = /\s/.test(cleaned) ? null : hebToInt(cleaned);
+    const numHit = !!n && n <= 697 && n >= l.from && n <= l.to;
+    return textHit || numHit;
   }
 
   function lessonCard(l) {
