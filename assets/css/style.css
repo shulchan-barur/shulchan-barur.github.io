@@ -280,3 +280,21 @@ html.a11y-contrast .banner a,html.a11y-contrast .footer a,html.a11y-contrast .ct
 .search,.topsearch{min-width:0;max-width:100%}
 .btn{max-width:100%;white-space:normal}
 @media (max-width:760px){.progress,.cta{padding:22px}.a11y-panel{max-height:calc(100vh - 110px);overflow:auto}}
+
+/* ---------- co-brand: בית מדרשיר dedication ---------- */
+.cobrand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.cobrand__sep{width:1px;height:58px;background:var(--gold)}
+.midrash__name{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:700;font-size:24px;line-height:1.15;color:var(--paper)}
+.midrash__flame{width:24px;height:24px;flex:none}
+.midrash__ded{font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.3;color:var(--gold);margin-top:2px}
+@media (max-width:760px){
+  .cobrand{gap:8px 12px;width:100%}
+  .cobrand .brand__name{font-size:23px !important}
+  .cobrand .brand svg{width:32px;height:32px}
+  .cobrand__sep{height:34px}
+  .midrash{display:contents}
+  .midrash__name{font-size:21px}
+  .midrash__flame{width:20px;height:20px}
+  .midrash__ded{flex-basis:100%;order:5;font-size:19px;margin-top:2px;padding-top:8px;border-top:1px solid rgba(217,178,111,.45)}
+}
+html.a11y-contrast .midrash__name{color:#fff}

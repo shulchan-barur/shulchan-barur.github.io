@@ -26,10 +26,17 @@
   <svg class="banner__pattern" aria-hidden="true"><defs><pattern id="star" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z" fill="none" stroke="#D9B26F" stroke-width="1"/><circle cx="32" cy="32" r="6" fill="none" stroke="#D9B26F" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="./">
+      <div class="cobrand">
+        <a class="brand" href="./">
         <svg aria-hidden="true" width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="4" fill="none" stroke="#D9B26F" stroke-width="1.5" transform="rotate(45 20 20)"/><text x="20" y="27" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="20" font-weight="900" fill="#D9B26F">ש</text></svg>
         <span class="brand__name" style="font-size:22px">שולחן ברור</span>
       </a>
+      <span class="cobrand__sep" aria-hidden="true"></span>
+      <div class="midrash">
+        <div class="midrash__name"><svg aria-hidden="true" class="midrash__flame" viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.2 3 4 5.2 4 8.2a4 4 0 0 1-8 0c0-1.8.9-3 2-4.2.1 1.4.8 2.4 2 2.7-.6-2.4-.4-4.5 0-6.7z" fill="#E8B85C"/><rect x="9" y="15" width="6" height="7" rx="1" fill="#C8C1B2"/></svg>בית מדרשיר</div>
+        <div class="midrash__ded">לעילוי נשמת סגן שיר חג׳אג׳ הי״ד</div>
+      </div>
+    </div>
       <form class="topsearch" action="./" method="get" role="search">
         <label for="tq" class="sr-only">מעבר לסימן או חיפוש</label>
         <input id="tq" name="q" type="search" placeholder="מעבר לסימן או חיפוש…">
