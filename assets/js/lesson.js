@@ -48,24 +48,47 @@
 
   /* ---------- media ---------- */
   const main = $('lmain');
-  if (lesson.video.length) {
-    main.append(videoPlayer(lesson.video[0].yt, rangeText(lesson)));
-  } else if (lesson.audio.length) {
-    main.append(el('div', { class: 'audiocard' },
-      el('div', { class: 'audiocard__head' },
-        el('div', { class: 'audiocard__icon' }, icon('headphones')),
-        el('div', null, el('div', { class: 'serif', style: 'font-size:22px;font-weight:700' }, 'שיעור שמע'),
-          el('small', null, (lesson.topic ? lesson.topic + ' · ' : '') + fmtDur(lesson.audio[0].dur)))),
-      el('audio', { controls: true, preload: 'metadata', src: lesson.audio[0].url })));
+  const hasVideo = lesson.video.length > 0, hasAudio = lesson.audio.length > 0;
+  const audioCard = () => el('div', { class: 'audiocard' },
+    el('div', { class: 'audiocard__head' },
+      el('div', { class: 'audiocard__icon' }, icon('headphones')),
+      el('div', null, el('div', { class: 'serif', style: 'font-size:22px;font-weight:700' }, 'שיעור שמע'),
+        el('small', null, (lesson.topic ? lesson.topic + ' · ' : '') + fmtDur(lesson.audio[0].dur)))),
+    el('audio', { controls: true, preload: 'metadata', src: lesson.audio[0].url }));
+
+  const stage = el('div');
+  main.append(stage);
+  if (hasVideo && hasAudio) {
+    // Video and audio of the same lesson. Some phones (content filters / VPN) can't play
+    // YouTube embeds, so offer a one-tap switch to audio and remember the choice.
+    let mode = SB.prefersAudio() ? 'audio' : 'video';
+    const seg = el('div', { class: 'seg', role: 'group', 'aria-label': 'אופן הצפייה' });
+    const bV = el('button', { type: 'button', class: 'seg__btn', onclick: () => setMode('video') }, icon('video'), 'וידאו');
+    const bA = el('button', { type: 'button', class: 'seg__btn', onclick: () => setMode('audio') }, icon('headphones'), 'שמע בלבד');
+    seg.append(bV, bA);
+    const hint = el('div', { class: 'hint' }, 'הווידאו לא נטען או מבקש להתחבר ליוטיוב? זה קורה לפעמים עם סינון תוכן או VPN. ',
+      el('button', { type: 'button', class: 'linkbtn', onclick: () => setMode('audio', true) }, 'לעבור להאזנה'));
+    function setMode(m, remember) {
+      mode = m;
+      if (remember || m === 'audio') SB.setPrefersAudio(m === 'audio');
+      if (m === 'video') SB.setPrefersAudio(false);
+      bV.setAttribute('aria-pressed', String(m === 'video'));
+      bA.setAttribute('aria-pressed', String(m === 'audio'));
+      stage.innerHTML = '';
+      if (m === 'video') stage.append(videoPlayer(lesson.video[0].yt, rangeText(lesson)), hint);
+      else stage.append(audioCard());
+    }
+    main.insertBefore(seg, stage);
+    setMode(mode);
+  } else if (hasVideo) {
+    stage.append(videoPlayer(lesson.video[0].yt, rangeText(lesson)));
+  } else if (hasAudio) {
+    stage.append(audioCard());
   }
 
   const btns = el('div', { class: 'btns' });
-  if (lesson.video.length) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
-  if (lesson.video.length && lesson.audio.length) {
-    const audioBox = el('div', { hidden: true, style: 'width:100%' }, el('audio', { controls: true, preload: 'none', src: lesson.audio[0].url, style: 'width:100%' }));
-    btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: () => { audioBox.hidden = !audioBox.hidden; } }, icon('headphones'), 'האזנה (שמע בלבד)'));
-    main.append(btns, audioBox);
-  } else main.append(btns);
+  if (hasVideo) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
+  main.append(btns);
   btns.append(el('a', { class: 'btn btn--ghost', href: SPOTIFY, target: '_blank', rel: 'noopener' }, icon('podcast'), 'הפודקאסט בספוטיפיי'));
   btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: share }, 'שיתוף'));
 

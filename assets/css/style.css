@@ -226,3 +226,10 @@ section{scroll-margin-top:20px}
 .mb svg{width:15px;height:15px}
 .mb--video{background:var(--ink);color:var(--gold)}
 .mb--audio{background:var(--sand);color:var(--brown-d)}
+
+/* video / audio switch */
+.seg{display:inline-flex;align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
+.seg__btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:15px;cursor:pointer}
+.seg__btn[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.hint{font-size:14px;color:var(--muted-2);margin-top:10px}
+.linkbtn{background:none;border:0;padding:0;color:var(--brown);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}

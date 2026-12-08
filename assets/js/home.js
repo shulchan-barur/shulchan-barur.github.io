@@ -23,7 +23,8 @@
     document.getElementById('latestTopic').textContent = [latest.topic, fmtDur(totalDur(latest))].filter(Boolean).join(' · ');
     const media = document.getElementById('latestMedia');
     media.innerHTML = '';
-    if (latest.video && latest.video.length) media.append(videoPlayer(latest.video[0].yt, rangeText(latest)));
+    const useVideo = latest.video && latest.video.length && !(SB.prefersAudio() && latest.audio && latest.audio.length);
+    if (useVideo) media.append(videoPlayer(latest.video[0].yt, rangeText(latest)));
     else if (latest.audio && latest.audio.length) {
       media.append(el('div', { class: 'audiocard' },
         el('div', { class: 'audiocard__head' },

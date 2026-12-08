@@ -103,5 +103,8 @@
         tags));
   }
 
-  window.SB = { toHeb, hebToInt, PARTS, PART_ORDER, rangeText, rangeShort, fmtDur, totalDur, loadData, el, icon, lessonUrl, matchLesson, lessonCard };
+  function prefersAudio() { try { return localStorage.getItem('sb-mode') === 'audio'; } catch (_) { return false; } }
+  function setPrefersAudio(v) { try { v ? localStorage.setItem('sb-mode', 'audio') : localStorage.removeItem('sb-mode'); } catch (_) {} }
+
+  window.SB = { prefersAudio, setPrefersAudio, toHeb, hebToInt, PARTS, PART_ORDER, rangeText, rangeShort, fmtDur, totalDur, loadData, el, icon, lessonUrl, matchLesson, lessonCard };
 })();
