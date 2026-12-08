@@ -90,13 +90,13 @@
   if (hasVideo) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
   main.append(btns);
   btns.append(el('a', { class: 'btn btn--ghost', href: SPOTIFY, target: '_blank', rel: 'noopener' }, icon('podcast'), 'הפודקאסט בספוטיפיי'));
-  btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: share }, 'שיתוף'));
+  btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: share }, icon('share'), el('span', null, 'שיתוף')));
 
   async function share(e) {
-    const url = location.href, title = document.title;
+    const btn = e.currentTarget, url = location.href, title = document.title;
     try {
       if (navigator.share) await navigator.share({ title, url });
-      else { await navigator.clipboard.writeText(url); e.target.textContent = 'הקישור הועתק'; }
+      else { await navigator.clipboard.writeText(url); const t = btn && btn.querySelector('span'); if (t) t.textContent = 'הקישור הועתק'; }
     } catch (_) { /* cancelled */ }
   }
 

@@ -34,7 +34,7 @@
         el('audio', { controls: true, preload: 'none', src: latest.audio[0].url })));
     }
     const btns = document.getElementById('latestBtns');
-    btns.append(el('a', { class: 'btn btn--dark', href: lessonUrl(latest) }, 'לדף השיעור עם הטקסט'));
+    btns.append(el('a', { class: 'btn btn--dark', href: lessonUrl(latest) }, icon('book'), 'לדף השיעור עם הטקסט'));
     if (latest.video && latest.video.length)
       btns.append(el('a', { class: 'btn btn--ghost', href: 'https://www.youtube.com/watch?v=' + latest.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'צפייה ביוטיוב'));
     else
