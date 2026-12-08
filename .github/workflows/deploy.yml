@@ -44,12 +44,12 @@ jobs:
       - name: Prepare site folder
         run: |
           mkdir -p _site
-          cp -r index.html lesson.html 404.html assets data _site/
+          cp -r index.html lesson.html accessibility.html 404.html assets data _site/
           rm -rf _site/data/cache
           touch _site/.nojekyll
           # cache-busting: browsers fetch fresh CSS/JS after every deploy
           V=$(date +%Y%m%d%H%M)
-          sed -i "s/__V__/$V/g" _site/index.html _site/lesson.html
+          sed -i "s/__V__/$V/g" _site/index.html _site/lesson.html _site/accessibility.html
 
       - uses: actions/upload-pages-artifact@v3
         with:

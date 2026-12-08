@@ -57,7 +57,7 @@
           <button class="tab" role="tab" id="tabComm" aria-selected="false" aria-controls="textPane">מפרשים</button>
         </div>
         <div class="simanim" id="simanim" role="group" aria-label="בחירת סימן"></div>
-        <div class="text" id="textPane" role="tabpanel"><div class="loading">טוען טקסט…</div></div>
+        <div class="text" id="textPane" role="tabpanel" aria-live="polite" tabindex="0"><div class="loading">טוען טקסט…</div></div>
         <div class="panel__foot" id="credit">הטקסט מתוך <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a></div>
       </div>
     </aside>
@@ -66,9 +66,11 @@
 
 <footer class="footer">
   שולחן ברור · לימוד כל השולחן ערוך בשנה עם הרב אילן משה מארק<br>
-  <small>טקסט השולחן ערוך והמפרשים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a> · רקע: יורה דעה, למברג תרכ״ד, צילום Jacek Proszyk (CC0)</small>
+  <small>טקסט השולחן ערוך והמפרשים: <a href="https://www.sefaria.org" target="_blank" rel="noopener">ספריא</a> · רקע: יורה דעה, למברג תרכ״ד, צילום Jacek Proszyk (CC0)</small><br>
+  <a href="accessibility.html">הצהרת נגישות</a>
 </footer>
 
+<script src="assets/js/a11y.js?v=__V__"></script>
 <script src="assets/js/common.js?v=__V__"></script>
 <script src="assets/js/lesson.js?v=__V__"></script>
 </body>
