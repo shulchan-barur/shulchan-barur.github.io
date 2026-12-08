@@ -1,5 +1,33 @@
 [
  {
+  "ep": 91,
+  "title": "פרק 91: חושן משפט, סימן עב (חלק 1)",
+  "topic": "חושן משפט",
+  "label": "עב (חלק 1)",
+  "part": "hm",
+  "from": 72,
+  "to": 72,
+  "piece": 1,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/130959828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F9866686a-17d3-b60f-8751-97a9e0b1d829.m4a",
+  "dur": 1071,
+  "date": "2026-12-08T18:47:47+00:00"
+ },
+ {
+  "ep": 6,
+  "title": "פרק 6: יורה דעה, שחיטה וטריפות, סימנים כה-לב",
+  "topic": "יורה דעה, שחיטה וטריפות",
+  "label": "כה-לב",
+  "part": "yd",
+  "from": 25,
+  "to": 32,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/130958953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F0de5bf92-2e6c-895b-839f-ce0671e35ded.m4a",
+  "dur": 2660,
+  "date": "2026-12-08T18:39:22+00:00"
+ },
+ {
   "ep": 90,
   "title": "פרק 90: חושן משפט, סימן עא (חלק 2)",
   "topic": "חושן משפט",
