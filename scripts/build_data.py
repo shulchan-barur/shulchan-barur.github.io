@@ -336,8 +336,18 @@ def main():
         print(f"youtube feed skipped: {exc}")
 
     pod_xml = fetch(PODCAST_RSS, "podcast.xml", offline)
-    episodes = parse_podcast(pod_xml) if pod_xml else []
-    print(f"podcast: {len(episodes)} episode(s)")
+    fresh = parse_podcast(pod_xml) if pod_xml else []
+    # Keep every episode ever seen (feeds may drop old items), keyed by title.
+    pod_path = DATA / "podcast.json"
+    saved = json.loads(pod_path.read_text(encoding="utf-8")) if pod_path.exists() else []
+    by_title = {e["title"]: e for e in saved}
+    new_count = sum(1 for e in fresh if e["title"] not in by_title)
+    for e in fresh:
+        by_title[e["title"]] = e
+    episodes = sorted(by_title.values(), key=lambda e: (e["date"] or "", e["ep"] or 0), reverse=True)
+    if not offline and (new_count or not pod_path.exists()):
+        pod_path.write_text(json.dumps(episodes, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"podcast: {len(fresh)} in feed, {new_count} new, {len(episodes)} total")
 
     settings_path = DATA / "settings.json"
     settings = json.loads(settings_path.read_text(encoding="utf-8")) if settings_path.exists() else {}
