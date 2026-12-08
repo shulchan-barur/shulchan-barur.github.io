@@ -252,9 +252,12 @@ def build(episodes, videos, settings=None):
             lid += f'-{ep["piece"]}'
         while lid in by_key:
             lid += "b"
-        topic = ep["topic"]
-        if topic.strip() == PARTS[ep["part"]]["name"]:  # title gave only the part name
-            topic = section_for(ep["part"], ep["from"]) or topic
+        topic = ep["topic"].strip()
+        part_name = PARTS[ep["part"]]["name"]
+        if topic.startswith(part_name):  # "יורה דעה, שחיטה וטריפות" -> "שחיטה וטריפות"
+            topic = topic[len(part_name):].strip(" ,")
+        if not topic:  # title gave only the part name
+            topic = section_for(ep["part"], ep["from"]) or part_name
         lesson = {
             "id": lid, "part": ep["part"], "from": ep["from"], "to": ep["to"],
             "piece": ep["piece"], "topic": topic, "label": ep["label"],
@@ -340,12 +343,15 @@ def main():
     # Keep every episode ever seen (feeds may drop old items), keyed by title.
     pod_path = DATA / "podcast.json"
     saved = json.loads(pod_path.read_text(encoding="utf-8")) if pod_path.exists() else []
-    by_title = {e["title"]: e for e in saved}
-    new_count = sum(1 for e in fresh if e["title"] not in by_title)
+    # key by audio file, so renaming an episode updates it instead of duplicating it
+    key = lambda e: e.get("audio") or e["title"]
+    by_key = {key(e): e for e in saved}
+    new_count = sum(1 for e in fresh if key(e) not in by_key)
+    changed = new_count or any(by_key.get(key(e)) != e for e in fresh)
     for e in fresh:
-        by_title[e["title"]] = e
-    episodes = sorted(by_title.values(), key=lambda e: (e["date"] or "", e["ep"] or 0), reverse=True)
-    if not offline and (new_count or not pod_path.exists()):
+        by_key[key(e)] = e
+    episodes = sorted(by_key.values(), key=lambda e: (e["date"] or "", e["ep"] or 0), reverse=True)
+    if not offline and (changed or not pod_path.exists()):
         pod_path.write_text(json.dumps(episodes, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"podcast: {len(fresh)} in feed, {new_count} new, {len(episodes)} total")
 
