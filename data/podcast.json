@@ -1,5 +1,47 @@
 [
  {
+  "ep": 7,
+  "title": "פרק 7: יורה דעה, שחיטה וטריפות, סימנים לג-לה",
+  "topic": "יורה דעה, שחיטה וטריפות",
+  "label": "לג-לה",
+  "part": "yd",
+  "from": 33,
+  "to": 35,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131065384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F0e28da89-f39d-916a-761c-0e5a3e94bb09.m4a",
+  "dur": 2836,
+  "date": "2026-12-10T07:04:11+00:00"
+ },
+ {
+  "ep": 94,
+  "title": "פרק 94: חושן משפט, סימן עב (חלק 4)",
+  "topic": "חושן משפט",
+  "label": "עב (חלק 4)",
+  "part": "hm",
+  "from": 72,
+  "to": 72,
+  "piece": 4,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131065278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F5b96ddc9-99f1-5ba7-febf-9f1391f7ed46.m4a",
+  "dur": 759,
+  "date": "2026-12-10T07:01:53+00:00"
+ },
+ {
+  "ep": 93,
+  "title": "פרק 93: חושן משפט, סימן עב (חלק 3)",
+  "topic": "חושן משפט",
+  "label": "עב (חלק 3)",
+  "part": "hm",
+  "from": 72,
+  "to": 72,
+  "piece": 3,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131065216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F8b35e8c5-75a6-ebec-a8e5-d74af78781f8.m4a",
+  "dur": 1171,
+  "date": "2026-12-10T07:00:17+00:00"
+ },
+ {
   "ep": 92,
   "title": "פרק 92: חושן משפט, סימן עב (חלק 2)",
   "topic": "חושן משפט",
