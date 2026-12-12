@@ -205,6 +205,7 @@ def parse_podcast(xml_bytes):
             "piece": int(piece.group(1)) if piece else None,
             "cont": "המשך" in range_text,
             "audio": enclosure.get("url") if enclosure is not None else None,
+            "guid": (item.findtext("guid") or "").strip() or None,  # stays the same when the audio file is replaced
             "link": (item.findtext("link") or "").strip() or None,  # episode page, redirects to the Spotify episode
             "dur": hms_to_seconds(item.findtext("itunes:duration", default="0", namespaces=ns)),
             "date": parsedate_to_datetime(pub).isoformat() if pub else None,
@@ -347,13 +348,27 @@ def main():
     # Keep every episode ever seen (feeds may drop old items), keyed by title.
     pod_path = DATA / "podcast.json"
     saved = json.loads(pod_path.read_text(encoding="utf-8")) if pod_path.exists() else []
-    # key by audio file, so renaming an episode updates it instead of duplicating it
-    key = lambda e: e.get("audio") or e["title"]
-    by_key = {key(e): e for e in saved}
-    new_count = sum(1 for e in fresh if key(e) not in by_key)
-    changed = new_count or any(by_key.get(key(e)) != e for e in fresh)
+    # Match each feed episode to a saved one by its permanent guid, then by audio file, then by
+    # title - so renaming an episode or replacing its audio file updates it instead of duplicating it.
+    episodes_list = list(saved)
+    def find(e):
+        for field in ("guid", "audio", "title"):
+            if e.get(field):
+                for i, old in enumerate(episodes_list):
+                    if old.get(field) == e[field]:
+                        return i
+        return None
+    new_count, changed = 0, False
     for e in fresh:
-        by_key[key(e)] = e
+        i = find(e)
+        if i is None:
+            episodes_list.append(e)
+            new_count += 1
+            changed = True
+        elif episodes_list[i] != e:
+            episodes_list[i] = e
+            changed = True
+    by_key = {id(e): e for e in episodes_list}
     episodes = sorted(by_key.values(), key=lambda e: (e["date"] or "", e["ep"] or 0), reverse=True)
     if not offline and (changed or not pod_path.exists()):
         pod_path.write_text(json.dumps(episodes, ensure_ascii=False, indent=1), encoding="utf-8")
