@@ -1,0 +1,23 @@
+name: diag
+on:
+  push:
+    branches: [diag]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: diag}
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: |
+          python3 - <<'PY'
+          import json,subprocess
+          for e in json.load(open('data/podcast.json')):
+            if e['part']=='hm' and e['ep'] in (38,40,45,46,47,48,52,60,80,98) or (e['part']=='yd' and e['ep'] in (6,7)):
+              u=e['audio']
+              h=subprocess.run(['curl','-sIL',u],capture_output=True,text=True).stdout
+              keep=('content-type','content-length','accept-ranges','access-control-allow-origin','location')
+              lines=[l.strip() for l in h.splitlines() if l.startswith('HTTP') or l.split(':')[0].lower() in keep]
+              p=subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,codec_type,sample_rate,channels,bit_rate:format=format_name,duration','-of','compact',u],capture_output=True,text=True)
+              print('EP',e['part'],e['ep'],e['title']); print('  '+' | '.join(lines)); print('  '+p.stdout.replace('\n',' ; ')+p.stderr[:300])
+          PY
