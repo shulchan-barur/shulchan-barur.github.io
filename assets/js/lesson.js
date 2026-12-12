@@ -89,7 +89,7 @@
   const btns = el('div', { class: 'btns' });
   if (hasVideo) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
   main.append(btns);
-  btns.append(el('a', { class: 'btn btn--ghost', href: SPOTIFY, target: '_blank', rel: 'noopener' }, icon('podcast'), 'הפודקאסט בספוטיפיי'));
+  btns.append(el('a', { class: 'btn btn--ghost', href: lesson.link || SPOTIFY, target: '_blank', rel: 'noopener' }, icon('podcast'), lesson.link ? 'הפרק בספוטיפיי' : 'הפודקאסט בספוטיפיי'));
   btns.append(el('button', { class: 'btn btn--ghost', type: 'button', onclick: share }, icon('share'), el('span', null, 'שיתוף')));
 
   async function share(e) {

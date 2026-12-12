@@ -38,7 +38,7 @@
     if (latest.video && latest.video.length)
       btns.append(el('a', { class: 'btn btn--ghost', href: 'https://www.youtube.com/watch?v=' + latest.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'צפייה ביוטיוב'));
     else
-      btns.append(el('a', { class: 'btn btn--ghost', href: 'https://open.spotify.com/show/7yI4ZFXzVXXzbGgMYFyiuz', target: '_blank', rel: 'noopener' }, icon('podcast'), 'האזנה בספוטיפיי'));
+      btns.append(el('a', { class: 'btn btn--ghost', href: latest.link || 'https://open.spotify.com/show/7yI4ZFXzVXXzbGgMYFyiuz', target: '_blank', rel: 'noopener' }, icon('podcast'), 'האזנה בספוטיפיי'));
   }
 
   function videoPlayer(yt, label) {

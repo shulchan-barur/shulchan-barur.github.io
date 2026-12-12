@@ -118,11 +118,14 @@ def to_heb(n):
 def parse_range(text):
     """Return (from, to) simanim found in a range text, or (None, None)."""
     text = re.sub(r"\(.*?\)", " ", text)
-    tokens = re.split(r"[\s\-–־,]+", text)
+    tokens = [t.strip() for t in re.split(r"[\s\-–־,]+", text) if t.strip()]
     nums = []
-    for tok in tokens:
-        tok = tok.strip()
-        if not tok or tok in NON_NUMERAL_WORDS:
+    for i, tok in enumerate(tokens):
+        # "עד" is the word "until" only between two simanim; alone it is siman 74
+        if tok == "עד" and not (nums and i + 1 < len(tokens)):
+            nums.append(74)
+            continue
+        if tok in NON_NUMERAL_WORDS:
             continue
         for prefix in ("מ", "ב"):
             # "מאמצע", "באמצע" already filtered; strip a stray prefix only if
@@ -202,6 +205,7 @@ def parse_podcast(xml_bytes):
             "piece": int(piece.group(1)) if piece else None,
             "cont": "המשך" in range_text,
             "audio": enclosure.get("url") if enclosure is not None else None,
+            "link": (item.findtext("link") or "").strip() or None,  # episode page, redirects to the Spotify episode
             "dur": hms_to_seconds(item.findtext("itunes:duration", default="0", namespaces=ns)),
             "date": parsedate_to_datetime(pub).isoformat() if pub else None,
         })
@@ -261,7 +265,7 @@ def build(episodes, videos, settings=None):
         lesson = {
             "id": lid, "part": ep["part"], "from": ep["from"], "to": ep["to"],
             "piece": ep["piece"], "topic": topic, "label": ep["label"],
-            "ep": ep["ep"], "date": ep["date"],
+            "ep": ep["ep"], "date": ep["date"], "link": ep.get("link"),
             "audio": [{"url": ep["audio"], "dur": ep["dur"]}] if ep["audio"] else [],
             "video": [], "extra": [],
         }
