@@ -10,6 +10,7 @@ Run:  python3 scripts/build_data.py            (fetch feeds, write files)
       python3 scripts/build_data.py --offline  (skip network, use cached feeds)
 """
 import json
+import time
 import re
 import sys
 import urllib.request
@@ -343,8 +344,19 @@ def main():
     except Exception as exc:  # keep building with what we have
         print(f"youtube feed skipped: {exc}")
 
-    pod_xml = fetch(PODCAST_RSS, "podcast.xml", offline)
+    pod_xml = fetch(f"{PODCAST_RSS}?t={int(time.time())}", "podcast.xml", offline)  # bypass stale CDN copies
     fresh = parse_podcast(pod_xml) if pod_xml else []
+    # An episode re-uploaded with a fixed audio file appears twice (same title) until the old one is
+    # deleted. Keep only the newest upload, judged by the upload date in the audio file's path.
+    def upload_key(e):
+        m = re.search(r"staging%2F(\d+)-(\d+)-(\d+)|staging/(\d+)-(\d+)-(\d+)", e.get("audio") or "")
+        return tuple(int(g) for g in m.groups() if g) if m else (0,)
+    newest = {}
+    for e in fresh:
+        k = e["title"]
+        if k not in newest or upload_key(e) > upload_key(newest[k]):
+            newest[k] = e
+    fresh = [e for e in fresh if newest[e["title"]] is e]
     # Keep every episode ever seen (feeds may drop old items), keyed by title.
     pod_path = DATA / "podcast.json"
     saved = json.loads(pod_path.read_text(encoding="utf-8")) if pod_path.exists() else []
