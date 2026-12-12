@@ -10,6 +10,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131088617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fee86ebee-0dd6-9f86-512f-94e2db7d2239.mp3",
+  "guid": "d5c36063-75a0-4bf6-8e8f-2d2acb63c2fe",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/99-e3tv0p9",
   "dur": 646,
   "date": "2026-12-10T14:27:22+00:00"
@@ -25,6 +26,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131088500/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fa6d04289-06cc-120f-9b13-85562456b3e8.mp3",
+  "guid": "abdb9403-4abc-4476-b467-25404983f0b0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/98-------2-e3tv0lk",
   "dur": 570,
   "date": "2026-12-10T14:25:05+00:00"
@@ -40,6 +42,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131088335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fd5f997f8-f3fa-6b05-6b4c-c7709d60d9cd.mp3",
+  "guid": "81a9ae43-d0be-46a1-bfbd-52fd705b3d8a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/97-------1-e3tv0gf",
   "dur": 870,
   "date": "2026-12-10T14:23:05+00:00"
@@ -55,6 +58,7 @@
   "piece": 6,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131088183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F6c4411dd-a838-853a-c35a-015704861e30.mp3",
+  "guid": "32d1af7a-7461-44c4-8461-8c943451a886",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/96-------6-e3tv0bn",
   "dur": 855,
   "date": "2026-12-10T14:20:21+00:00"
@@ -70,6 +74,7 @@
   "piece": 5,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131087510/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F29a13e59-0421-24ed-da41-38a54e53b585.mp3",
+  "guid": "98a2d846-4407-43f3-a61c-a40e3022791b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/95-------5-e3tuvmm",
   "dur": 1048,
   "date": "2026-12-10T14:17:03+00:00"
@@ -85,6 +90,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131065384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F0e28da89-f39d-916a-761c-0e5a3e94bb09.m4a",
+  "guid": "97e89401-cf08-47ce-91d8-dfdd34ceeb02",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/7----------e3tua38",
   "dur": 2836,
   "date": "2026-12-10T07:04:11+00:00"
@@ -100,6 +106,7 @@
   "piece": 4,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131065278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F5b96ddc9-99f1-5ba7-febf-9f1391f7ed46.m4a",
+  "guid": "8ee2ab55-614f-49b4-80f2-9064dceea711",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/94-------4-e3tu9vu",
   "dur": 759,
   "date": "2026-12-10T07:01:53+00:00"
@@ -115,6 +122,7 @@
   "piece": 3,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131065216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F8b35e8c5-75a6-ebec-a8e5-d74af78781f8.m4a",
+  "guid": "7384131b-e6da-4702-a6a2-5e51a2b4d46d",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/93-------3-e3tu9u0",
   "dur": 1171,
   "date": "2026-12-10T07:00:17+00:00"
@@ -130,6 +138,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/131002260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F88e6cfb5-b1e6-65be-bfd2-533802714bb3.m4a",
+  "guid": "f530929d-83b9-4e33-bef4-a9a60c28a62d",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/92-------2-e3tscek",
   "dur": 968,
   "date": "2026-12-09T10:16:16+00:00"
@@ -145,6 +154,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130959828/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F9866686a-17d3-b60f-8751-97a9e0b1d829.m4a",
+  "guid": "d54b4351-13d8-43e1-8e7a-c40caa3e86b5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/91-------1-e3tr30k",
   "dur": 1071,
   "date": "2026-12-08T18:47:47+00:00"
@@ -160,6 +170,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130958953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F0de5bf92-2e6c-895b-839f-ce0671e35ded.m4a",
+  "guid": "7d3aa581-fb98-4248-b695-2e52622f0681",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/6----------e3tr259",
   "dur": 2660,
   "date": "2026-12-08T18:39:22+00:00"
@@ -175,6 +186,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130913722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F95d056bd-20b5-7489-180b-e5502609e962.m4a",
+  "guid": "98a8ca08-24e3-468d-b35d-c87f9f2d09dc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/90-------2-e3tplvq",
   "dur": 648,
   "date": "2026-12-08T06:36:28+00:00"
@@ -190,6 +202,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130913575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F70ae00bf-9dd0-d1f7-0a86-19d83112eef0.m4a",
+  "guid": "f2b082c0-ce6d-430c-a6f2-929083950700",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/5----------e3tplr7",
   "dur": 2587,
   "date": "2026-12-08T06:34:59+00:00"
@@ -205,6 +218,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130885277/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fda2e1031-62bd-407b-fbc5-e2a3de22d72e.mp3",
+  "guid": "60ff3900-d317-4c6a-8787-5c3ebdd7e44f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/89-e3toq6t",
   "dur": 701,
   "date": "2026-12-07T20:11:40+00:00"
@@ -220,6 +234,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130885199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5fe5d09a-ca89-6c7d-3f84-719659cd4155.mp3",
+  "guid": "07900d1c-4cb8-476e-a156-4a383c735b84",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/88-e3toq4f",
   "dur": 791,
   "date": "2026-12-07T20:10:11+00:00"
@@ -235,6 +250,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130878418/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F517c63d3-ce81-a743-bdb8-a21162b4e597.m4a",
+  "guid": "8afcfa74-7b84-4968-bfc2-ed6901c6e17b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/87-e3tojgi",
   "dur": 865,
   "date": "2026-12-07T18:32:15+00:00"
@@ -250,6 +266,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130878341/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F66c5a471-09bf-4da2-10ee-3fa8cf2026cb.m4a",
+  "guid": "4f336765-2ea5-491b-b5e8-f5dc86267e85",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/86-e3toje5",
   "dur": 805,
   "date": "2026-12-07T18:31:03+00:00"
@@ -265,6 +282,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130878258/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F3c8cfb3e-cbab-90e0-03b9-ad9222fdf541.mp3",
+  "guid": "69f72881-3680-40c2-b3cd-6bb1ad73aa10",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/85-------2-e3tojbi",
   "dur": 859,
   "date": "2026-12-07T18:29:39+00:00"
@@ -280,6 +298,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877931/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fee83c3a0-823c-e624-c637-4f1e44eb9252.m4a",
+  "guid": "aa19ed52-10db-489b-a849-82096d284233",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/84-------1-e3toj1b",
   "dur": 989,
   "date": "2026-12-07T18:25:07+00:00"
@@ -295,6 +314,7 @@
   "piece": 4,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877842/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa3f7d1d5-1879-1f40-a0b7-d7aa7ab375c4.m4a",
+  "guid": "11a78f6a-90e6-461e-85ed-bc06ae4823d3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/83-------4-e3toiui",
   "dur": 821,
   "date": "2026-12-07T18:23:48+00:00"
@@ -310,6 +330,7 @@
   "piece": 3,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877762/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe18c6a55-b4b9-0e8b-b7fb-221f705bfda1.m4a",
+  "guid": "41835f31-b545-411f-adc0-12c2fa600e89",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/82-------3-e3tois2",
   "dur": 1168,
   "date": "2026-12-07T18:22:28+00:00"
@@ -325,6 +346,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877677/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9a634266-8ce1-efa3-8b30-d8bcb520de5f.mp3",
+  "guid": "72565603-5e85-4f79-bc78-d0785222f7e9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/81-------2-e3toipd",
   "dur": 1240,
   "date": "2026-12-07T18:21:06+00:00"
@@ -340,6 +362,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877363/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F0ba96f4b-1129-30f2-a3e8-1918ae2f9ca0.m4a",
+  "guid": "a913cc13-3544-4668-80d2-79d24cdd9019",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/80-------1-e3toifj",
   "dur": 1052,
   "date": "2026-12-07T18:16:20+00:00"
@@ -355,6 +378,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877275/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fecef4259-887b-6ccf-40b0-4cfa44093d70.m4a",
+  "guid": "a0f0f5c4-2c0b-418d-bfd0-1b88596d7f35",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/79-------2-e3toicr",
   "dur": 877,
   "date": "2026-12-07T18:15:02+00:00"
@@ -370,6 +394,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb6d0a8c7-840a-b8ca-d4a9-42e429c7aedb.m4a",
+  "guid": "44c1f927-9bf0-4e33-abd0-f85b907eaa84",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/78-------1-e3toi9t",
   "dur": 873,
   "date": "2026-12-07T18:13:45+00:00"
@@ -385,6 +410,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877099/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F4360655c-33e4-bfc4-dd04-693dad147310.m4a",
+  "guid": "997e963f-f2ad-47ae-8eaf-081a1d04228b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/77-e3toi7b",
   "dur": 218,
   "date": "2026-12-07T18:12:31+00:00"
@@ -400,6 +426,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130877014/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F16cb133c-22be-bf0c-7d0b-f4ae7a45e8c9.m4a",
+  "guid": "da81fb41-3aa3-4f69-af76-4b702095d521",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/76-e3toi4m",
   "dur": 243,
   "date": "2026-12-07T18:11:11+00:00"
@@ -415,6 +442,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130876944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe11548cc-2185-982a-da5d-5a6ee4770eb2.m4a",
+  "guid": "41948723-0c2a-4a33-94ad-5c1c5c161749",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/75-e3toi2g",
   "dur": 483,
   "date": "2026-12-07T18:09:54+00:00"
@@ -430,6 +458,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130876854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F43c9dc7d-d833-2d10-e6a8-d6edab2171bb.m4a",
+  "guid": "8a3ff9f8-4156-4479-aaed-6fd8d95e042c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/74-------2-e3tohvm",
   "dur": 500,
   "date": "2026-12-07T18:08:39+00:00"
@@ -445,6 +474,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130876727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F39fde287-0ebd-9682-221b-3688f910fc59.mp3",
+  "guid": "01885e89-9238-4c02-bb76-76d938a57ef7",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/73-------1-e3tohrn",
   "dur": 673,
   "date": "2026-12-07T18:06:36+00:00"
@@ -460,6 +490,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F62dc29b5-465d-96ac-c706-d65c1ac68531.m4a",
+  "guid": "5d820cd2-5bfd-4e6c-be2c-e480b7468eab",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/72-e3tob81",
   "dur": 929,
   "date": "2026-12-07T16:29:40+00:00"
@@ -475,6 +506,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F47d7df26-6c04-58f9-27b4-f0a259707738.m4a",
+  "guid": "d0857648-2c55-44c0-86d1-29450f9eea6a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/71-e3tob5s",
   "dur": 66,
   "date": "2026-12-07T16:28:31+00:00"
@@ -490,6 +522,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8ca53e69-aa47-0fc7-89a7-393b6a2cd838.m4a",
+  "guid": "0bb40125-e5b6-45c9-b4bc-d5b11bb6c137",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/70-e3tob3c",
   "dur": 881,
   "date": "2026-12-07T16:27:23+00:00"
@@ -505,6 +538,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869721/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb9a3f148-f055-c1dc-9e28-83bca30d47e1.m4a",
+  "guid": "614f589f-98fa-4c6b-ad64-b4459eff7988",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/69-e3tob0p",
   "dur": 219,
   "date": "2026-12-07T16:26:12+00:00"
@@ -520,6 +554,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F3d90e720-5ccc-9018-cc38-62941ddb3792.m4a",
+  "guid": "8c688d5e-e1b5-4557-ad77-e2178a89a5ff",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/68-e3toauc",
   "dur": 791,
   "date": "2026-12-07T16:24:55+00:00"
@@ -535,6 +570,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869573/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F087ba9a7-b4f6-61f7-b150-b791bd21b444.m4a",
+  "guid": "93595e70-e826-467e-8a84-e468b99089ff",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/67-e3toas5",
   "dur": 291,
   "date": "2026-12-07T16:23:46+00:00"
@@ -550,6 +586,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869490/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd2ffaef5-87c9-34e9-9fab-17cfee12157f.m4a",
+  "guid": "1bac27ea-40be-49f1-afc5-d99dc7fd51e4",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/66-e3toapi",
   "dur": 624,
   "date": "2026-12-07T16:22:37+00:00"
@@ -565,6 +602,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fbfced8fe-b091-5b89-647d-cd5575964e24.m4a",
+  "guid": "8017051b-01b2-4fc2-9688-831af4864200",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/65-e3toami",
   "dur": 238,
   "date": "2026-12-07T16:20:58+00:00"
@@ -580,6 +618,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869299/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Feb3142e4-4d5e-f5cd-6908-323d8df3ed98.m4a",
+  "guid": "8fa7ed8f-d126-48a1-8cee-0ee5dd20b9c5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/64-e3toajj",
   "dur": 331,
   "date": "2026-12-07T16:19:43+00:00"
@@ -595,6 +634,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F04359646-67cd-b9bb-b209-3bddc54c51e9.m4a",
+  "guid": "1e4dcdf9-29c3-4a9b-aec7-5ebf2132f43d",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/63-e3toah4",
   "dur": 583,
   "date": "2026-12-07T16:18:31+00:00"
@@ -610,6 +650,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130869090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6fb83d03-1ab7-73a7-f60e-94fb80466dab.m4a",
+  "guid": "a18b111c-0bce-4bbf-bfa6-baabaef126c0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/62-e3toad2",
   "dur": 278,
   "date": "2026-12-07T16:17:21+00:00"
@@ -625,6 +666,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868988/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8867e0db-23d8-9c13-eecc-13252c170f0c.m4a",
+  "guid": "2f8fcb52-e12e-42ed-a835-ceebfc5d6601",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/61-------2-e3toa9s",
   "dur": 678,
   "date": "2026-12-07T16:16:08+00:00"
@@ -640,6 +682,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F591fd2dc-f73c-0f36-9bdc-5aca4dcfae7d.m4a",
+  "guid": "48e869e2-4d42-4c60-bb42-021632019b8e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/60-------1-e3toa6m",
   "dur": 614,
   "date": "2026-12-07T16:14:41+00:00"
@@ -655,6 +698,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F335ee681-87af-0969-f000-5fb0b5928990.m4a",
+  "guid": "43b38585-e6a8-4ffd-91ae-2e01494b8e13",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/59-e3toa47",
   "dur": 204,
   "date": "2026-12-07T16:13:25+00:00"
@@ -670,6 +714,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868726/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe355107c-009c-ef20-7e2a-c636af6367fb.m4a",
+  "guid": "b945b59e-d445-45e6-82ce-454455f02ed9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/58-e3toa1m",
   "dur": 430,
   "date": "2026-12-07T16:12:10+00:00"
@@ -685,6 +730,7 @@
   "piece": 3,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F64d8b838-f1d4-2dcc-c31b-b196ffbfdff6.m4a",
+  "guid": "4a1014e3-3a59-40a5-bfda-10e7522764ef",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/57-------3-e3to9u7",
   "dur": 1302,
   "date": "2026-12-07T16:10:46+00:00"
@@ -700,6 +746,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868491/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F99536181-9c14-1d8a-30b5-2194ddb5ac9e.m4a",
+  "guid": "c24460bd-440f-40bd-bda6-23038cfec640",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/56-------2-e3to9qb",
   "dur": 1065,
   "date": "2026-12-07T16:09:15+00:00"
@@ -715,6 +762,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb2125abc-50b1-fabc-6cfc-dab276675de9.m4a",
+  "guid": "7975159c-6901-40de-9f63-f152c16806d0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/55-------1-e3to9mo",
   "dur": 952,
   "date": "2026-12-07T16:07:50+00:00"
@@ -730,6 +778,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130868286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffbd88cb9-8863-274b-a9dc-7e636e4f179f.m4a",
+  "guid": "c5a063d3-44ce-4912-9fab-9538eaee9143",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/54-------2-e3to9ju",
   "dur": 853,
   "date": "2026-12-07T16:06:27+00:00"
@@ -745,6 +794,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861513/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5466ca5a-765d-daa7-2bff-019821bb315b.m4a",
+  "guid": "80ca65a5-21a2-461f-af20-c43b6d0b4d6c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/53-------1-e3to309",
   "dur": 941,
   "date": "2026-12-07T14:26:43+00:00"
@@ -760,6 +810,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa1a7ae47-ab9f-7280-6553-557e941384ca.m4a",
+  "guid": "5e9cb39c-f4b9-4adb-8a84-c1446e7193cc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/52-e3to2ue",
   "dur": 712,
   "date": "2026-12-07T14:23:05+00:00"
@@ -775,6 +826,7 @@
   "piece": 3,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861304/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe9e54f87-7838-f951-94a0-d887fbb5a3d9.m4a",
+  "guid": "d6b89237-32c8-4822-a5e4-a71be65998cc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/51-------3-e3to2po",
   "dur": 526,
   "date": "2026-12-07T14:22:00+00:00"
@@ -790,6 +842,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861215/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdad4ee01-1410-74d6-1fc3-cf2d54477ce1.m4a",
+  "guid": "2e19a3a6-805b-4ae3-a5d3-0c63d86ef539",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/50-------2-e3to2mv",
   "dur": 234,
   "date": "2026-12-07T14:20:53+00:00"
@@ -805,6 +858,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F895a5cf4-b6d0-e989-8fa2-204ad1c09790.m4a",
+  "guid": "04d19908-f63d-47fa-947c-c3ef33170a8f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/49-------1-e3to2jn",
   "dur": 982,
   "date": "2026-12-07T14:19:20+00:00"
@@ -820,6 +874,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130861037/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb6752591-cf18-61f8-7879-5c8c3285cb69.m4a",
+  "guid": "3c36ca36-9025-49e4-b98c-06d9504f8a2e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/48-------2-e3to2hd",
   "dur": 536,
   "date": "2026-12-07T14:17:59+00:00"
@@ -835,6 +890,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860948/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F14214cf1-9cc9-bf83-8c5a-7e97dacd1e7f.m4a",
+  "guid": "5d305c27-3569-47f9-a9ab-b5f91f4f547f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/47-------1-e3to2ek",
   "dur": 850,
   "date": "2026-12-07T14:16:52+00:00"
@@ -850,6 +906,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860870/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6e5b7ec8-2919-3054-0594-71b92df24809.m4a",
+  "guid": "7b228e4b-b608-45c8-969f-f1125ead123f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/46-e3to2c6",
   "dur": 742,
   "date": "2026-12-07T14:15:45+00:00"
@@ -865,6 +922,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F208ed339-5604-6fc8-bacc-970d3a2381e0.m4a",
+  "guid": "0e9e65ac-86ab-4012-8b90-82d997648591",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/45-e3to29s",
   "dur": 204,
   "date": "2026-12-07T14:14:37+00:00"
@@ -880,6 +938,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6c927c11-225b-1fbf-c217-0f3e04449f01.m4a",
+  "guid": "cfcd3688-18da-4750-b4b6-4d4f99a0030a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/44-------2-e3to272",
   "dur": 519,
   "date": "2026-12-07T14:13:17+00:00"
@@ -895,6 +954,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860640/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fed446ac5-3837-3c50-1480-3ce60f80ffcd.m4a",
+  "guid": "9f121f39-3e6c-4cb8-9f73-d25765cbbcfd",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/43-------1-e3to250",
   "dur": 926,
   "date": "2026-12-07T14:12:07+00:00"
@@ -910,6 +970,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860554/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa924698c-276f-d289-eee9-6a2d02399ea8.m4a",
+  "guid": "737b908a-d90d-4e41-9d72-20d4e0bf8e9b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/42-e3to22a",
   "dur": 149,
   "date": "2026-12-07T14:10:56+00:00"
@@ -925,6 +986,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd37d92a0-5558-5603-fbe9-8949b65c6d2f.m4a",
+  "guid": "b4802d05-8ad1-4528-a42b-fae30fce3acd",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/41-------2-e3to203",
   "dur": 955,
   "date": "2026-12-07T14:09:43+00:00"
@@ -940,6 +1002,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860345/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F380453e3-69a8-3378-cf37-5adfd240ea51.m4a",
+  "guid": "ca221941-90d4-419f-b657-38fe57a395e8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/40-------1-e3to1rp",
   "dur": 1134,
   "date": "2026-12-07T14:08:13+00:00"
@@ -955,6 +1018,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860266/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb91b11d5-df4c-7d26-1f08-4d7b4d228bc2.m4a",
+  "guid": "4f62dea3-e0b3-4c27-8a66-abcb154f4c1e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/39-e3to1pa",
   "dur": 445,
   "date": "2026-12-07T14:07:07+00:00"
@@ -970,6 +1034,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860197/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fee6d18a7-a564-a088-a6b9-55f745f06ff4.m4a",
+  "guid": "0772379a-58b2-4042-a21c-63f1f2aee35c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/38-e3to1n5",
   "dur": 654,
   "date": "2026-12-07T14:06:01+00:00"
@@ -985,6 +1050,7 @@
   "piece": 3,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130860118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6b9c389c-f152-af7e-e003-37ddd354b60e.m4a",
+  "guid": "565fd200-cf52-4173-a53d-285f797e224b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/37-------3-e3to1km",
   "dur": 889,
   "date": "2026-12-07T14:04:49+00:00"
@@ -1000,6 +1066,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854498/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F4e871e03-1e0e-0696-4b14-2e331cc6b72c.m4a",
+  "guid": "cea3a82b-805c-4a6e-a016-e97f7a6025e1",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/36-------2-e3tns52",
   "dur": 896,
   "date": "2026-12-07T12:31:04+00:00"
@@ -1015,6 +1082,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7bac629e-6d01-5938-717d-17f7837457dd.m4a",
+  "guid": "9c97cafc-c79b-47a5-98b1-eea14612de1a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/35-------1-e3tns2t",
   "dur": 821,
   "date": "2026-12-07T12:29:54+00:00"
@@ -1030,6 +1098,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854360/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fafe50c86-908a-90c0-fc03-ad8e601ce91c.m4a",
+  "guid": "e9074dd4-df37-461d-8e6d-445b22ad35cb",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/34-------2-e3tns0o",
   "dur": 393,
   "date": "2026-12-07T12:28:47+00:00"
@@ -1045,6 +1114,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F387d6161-5485-6bb5-47df-95d9854fb375.m4a",
+  "guid": "9f522dea-e466-49f0-b49f-65b59c6af592",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/33-------1-e3tnrui",
   "dur": 800,
   "date": "2026-12-07T12:27:38+00:00"
@@ -1060,6 +1130,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854204/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9b2ded0c-ef18-3835-f0ce-f264c821c29b.m4a",
+  "guid": "b2773982-e13f-4bcf-b92c-1ae417107cd4",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/32-e3tnrrs",
   "dur": 237,
   "date": "2026-12-07T12:26:12+00:00"
@@ -1075,6 +1146,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854139/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd40dc6c5-00d8-60d4-bb8a-d024e5938d42.m4a",
+  "guid": "572d1c6a-80a4-46a3-a481-dfb4e642632e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/31-e3tnrpr",
   "dur": 577,
   "date": "2026-12-07T12:25:04+00:00"
@@ -1090,6 +1162,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130854063/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7178bb41-3982-0444-9c33-112ca4e83a12.m4a",
+  "guid": "fb255798-3ff5-4ef8-8cae-5ef87b0a0850",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/30-e3tnrnf",
   "dur": 1455,
   "date": "2026-12-07T12:23:56+00:00"
@@ -1105,6 +1178,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7656114d-5ed8-9500-f0c7-c34a12cb67e2.m4a",
+  "guid": "da8fce0e-c30f-4083-88a9-d740ced0b44e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/29-e3tnrle",
   "dur": 539,
   "date": "2026-12-07T12:22:47+00:00"
@@ -1120,6 +1194,7 @@
   "piece": 2,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853907/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fc55d2e06-f791-5b81-c479-4111beca67cc.m4a",
+  "guid": "b9094891-1bc3-4662-890c-3f606f5dc2ce",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/28-------2-e3tnrij",
   "dur": 656,
   "date": "2026-12-07T12:21:12+00:00"
@@ -1135,6 +1210,7 @@
   "piece": 1,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8980ad40-c460-570d-af78-fe90723c0991.m4a",
+  "guid": "df68bceb-14c4-4d07-9977-1c129b2e452e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/27-------1-e3tnrgo",
   "dur": 1091,
   "date": "2026-12-07T12:20:02+00:00"
@@ -1150,6 +1226,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F28212f11-1f99-a2eb-22f6-27f057c61a1b.m4a",
+  "guid": "e1bfe083-435f-4b27-85f2-bda3bc1741b1",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/26-e3tnrea",
   "dur": 210,
   "date": "2026-12-07T12:18:43+00:00"
@@ -1165,6 +1242,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853663/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdd9bb20f-d5df-7fab-3c2e-756f3f9f13aa.m4a",
+  "guid": "64cb47d7-8cf2-4f3e-8e2a-d9c33712efe9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/25-e3tnrav",
   "dur": 334,
   "date": "2026-12-07T12:17:07+00:00"
@@ -1180,6 +1258,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6a4d8d92-6a7d-f3b8-7db9-dfcc4e7ec236.m4a",
+  "guid": "c735af1a-9c74-42e2-b0f8-7a799a969cad",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/24-e3tnr7p",
   "dur": 898,
   "date": "2026-12-07T12:15:38+00:00"
@@ -1195,6 +1274,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853457/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fceeea73e-a32b-4f81-62ff-852a100d8efb.m4a",
+  "guid": "bb32cc33-974d-4204-bff5-f759900284a2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/23-e3tnr4h",
   "dur": 296,
   "date": "2026-12-07T12:14:16+00:00"
@@ -1210,6 +1290,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853384/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9842f903-dd46-f1b7-47d4-a11457a7b3d4.m4a",
+  "guid": "71f2087c-cb3c-4744-9433-2e741786aabe",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/22-e3tnr28",
   "dur": 224,
   "date": "2026-12-07T12:13:03+00:00"
@@ -1225,6 +1306,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F24412cba-c04a-ec14-678b-7104c30b4668.m4a",
+  "guid": "5007c3be-c724-45f5-911b-acb642ac05f6",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/21-e3tnr07",
   "dur": 457,
   "date": "2026-12-07T12:11:54+00:00"
@@ -1240,6 +1322,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ff6ea55c0-5b19-e922-49c1-9a112fcae645.m4a",
+  "guid": "cd64ad95-b549-4507-a94b-803c60aeda9c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/20-e3tnqt8",
   "dur": 195,
   "date": "2026-12-07T12:10:28+00:00"
@@ -1255,6 +1338,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853167/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F84f76252-d6b4-3920-372c-2b3c8fe168e6.m4a",
+  "guid": "56447b1f-a101-4ceb-a7ec-a1cf9369abce",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/19-e3tnqrf",
   "dur": 230,
   "date": "2026-12-07T12:09:19+00:00"
@@ -1270,6 +1354,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853108/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa9eb47bb-84c9-020e-e4a2-3182552ba863.m4a",
+  "guid": "97ae815b-d114-4ea6-b228-88ab5c820e6a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/18-e3tnqpk",
   "dur": 168,
   "date": "2026-12-07T12:08:09+00:00"
@@ -1285,6 +1370,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130853050/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8d50f1a6-02ca-6492-0d1e-6afdbaed7831.m4a",
+  "guid": "c9e8dbec-740b-4d27-b630-b221d94f9d57",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/17-e3tnqnq",
   "dur": 602,
   "date": "2026-12-07T12:06:58+00:00"
@@ -1300,6 +1386,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130852966/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7b9cda68-22f7-1127-b560-496239b1e28c.m4a",
+  "guid": "01e277fb-2cc2-47ce-b372-fb6cf2e05820",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/16-e3tnql6",
   "dur": 974,
   "date": "2026-12-07T12:05:38+00:00"
@@ -1315,6 +1402,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130852887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdd3a767c-0db4-a385-8fc4-353fea6216d2.m4a",
+  "guid": "6ce9d3b2-cdb4-48ed-89a4-e59924a6c0cd",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/15-e3tnqin",
   "dur": 483,
   "date": "2026-12-07T12:04:28+00:00"
@@ -1330,6 +1418,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848406/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8c3d29ab-4a1d-39df-2b94-81756daa394c.m4a",
+  "guid": "5aff963d-074d-46dc-9637-c7d853924f11",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/14-e3tnm6m",
   "dur": 758,
   "date": "2026-12-07T10:31:33+00:00"
@@ -1345,6 +1434,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848341/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd596a060-ab84-003d-c58e-9498c3716538.m4a",
+  "guid": "a9766a8c-ecb3-40d5-81e9-1986ed6b3f43",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/13-e3tnm4l",
   "dur": 1099,
   "date": "2026-12-07T10:30:27+00:00"
@@ -1360,6 +1450,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F30b5db7a-d0f3-8cdd-8807-5d8e400e6fa5.m4a",
+  "guid": "597b9785-a99c-4e6d-8ddf-7aaa8401e4a0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/12-e3tnm1a",
   "dur": 601,
   "date": "2026-12-07T10:28:24+00:00"
@@ -1375,6 +1466,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848173/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9baf124c-32d4-4379-28cf-69de97d8c15d.m4a",
+  "guid": "dc2ee2f0-f956-47fd-8f0c-444ff583c6a6",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/11-e3tnlvd",
   "dur": 1161,
   "date": "2026-12-07T10:27:15+00:00"
@@ -1390,6 +1482,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6b42d700-aa5c-df86-47ee-8e0d0db574b9.m4a",
+  "guid": "591e9a5d-7a7d-4268-ab51-13f99431761a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/10-e3tnltu",
   "dur": 842,
   "date": "2026-12-07T10:26:05+00:00"
@@ -1405,6 +1498,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fbebced8e-cc08-c7bc-38e6-49b0f249cb8d.m4a",
+  "guid": "b53219e0-28c4-4375-a280-fc7418e507f1",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/9-e3tnlsa",
   "dur": 187,
   "date": "2026-12-07T10:24:59+00:00"
@@ -1420,6 +1514,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130848009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F78ff0c63-9577-fd4d-923f-ca5cd3be4c55.m4a",
+  "guid": "7273cb4c-c8fc-43f7-a932-d637411e5198",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/8-e3tnlq9",
   "dur": 604,
   "date": "2026-12-07T10:23:32+00:00"
@@ -1435,6 +1530,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847964/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb41e5488-7e32-d080-d5e1-0e9ed570244b.m4a",
+  "guid": "a612292c-6d84-468f-b0e7-220f90cfe5f8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/7-e3tnlos",
   "dur": 788,
   "date": "2026-12-07T10:22:26+00:00"
@@ -1450,6 +1546,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5eec643a-2f5e-093c-71c7-a8c0294b04cc.m4a",
+  "guid": "95abf655-744a-4057-932a-35fbb3309445",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/6-e3tnlmr",
   "dur": 1172,
   "date": "2026-12-07T10:21:19+00:00"
@@ -1465,6 +1562,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F1be9ca61-3bfa-1ba9-204e-3a8420923501.m4a",
+  "guid": "05207d59-6a68-4b5d-9749-ee1b954ce284",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/5-------e3tnllh",
   "dur": 661,
   "date": "2026-12-07T10:20:12+00:00"
@@ -1480,6 +1578,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fabf21bf3-cac0-4271-91fc-d711e415a13a.m4a",
+  "guid": "425c7064-bafb-42c2-92af-466dc3993fa9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/4-e3tnljq",
   "dur": 696,
   "date": "2026-12-07T10:18:41+00:00"
@@ -1495,6 +1594,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847745/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F4ea89279-8d3a-63bf-5292-64807be17de5.m4a",
+  "guid": "693ae37b-969c-4035-86fa-03f558a0bca8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/3-e3tnli1",
   "dur": 770,
   "date": "2026-12-07T10:17:34+00:00"
@@ -1510,6 +1610,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F130017be-5877-0a20-a740-74b2dbb84ba0.m4a",
+  "guid": "fa2afbb2-deaa-4a73-8c03-4981ecb2a5bc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/2-e3tnlge",
   "dur": 455,
   "date": "2026-12-07T10:16:27+00:00"
@@ -1525,6 +1626,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847653/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9fa06379-a10f-0675-8439-b8ab8f9c86ff.m4a",
+  "guid": "0ae7b7ca-7571-4965-8e6a-795f3e88a234",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/1-e3tnlf5",
   "dur": 1407,
   "date": "2026-12-07T10:15:22+00:00"
@@ -1540,6 +1642,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F925f758f-2249-a19f-cd9a-4aaeba723a86.m4a",
+  "guid": "8c96ed07-b871-4cf8-9f79-7fe38d11ccec",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/4----------e3tnlc8",
   "dur": 2302,
   "date": "2026-12-07T10:13:20+00:00"
@@ -1555,6 +1658,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847510/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F555ec805-d8ef-f86b-8e66-51efffdf8a23.m4a",
+  "guid": "7bd1ab26-5428-48bd-94b7-81b5ee42074c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/3----------e3tnlam",
   "dur": 2988,
   "date": "2026-12-07T10:12:11+00:00"
@@ -1570,6 +1674,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5a33549f-cb4a-cdb1-b3aa-bc14743dc445.m4a",
+  "guid": "74d0eb59-8d6a-4f20-935a-31c4c5955052",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/2----------e3tnl9d",
   "dur": 2978,
   "date": "2026-12-07T10:11:04+00:00"
@@ -1585,6 +1690,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F15eeb3de-82d8-154f-5d35-69a26a303250.m4a",
+  "guid": "f422ee37-cdea-476d-88dc-2c3b9d702e01",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/1----------e3tnl6f",
   "dur": 2740,
   "date": "2026-12-07T10:08:47+00:00"
@@ -1600,6 +1706,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ff2129720-d14e-18c7-d412-f95eaeb7fed5.m4a",
+  "guid": "b2ffd263-d05b-451d-a61e-13ea4485a401",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/107----------e3tnl1m",
   "dur": 2637,
   "date": "2026-12-07T10:05:14+00:00"
@@ -1615,6 +1722,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130847177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F244da371-e665-2eb7-3947-af42c515e549.m4a",
+  "guid": "2885b82a-08a3-4b07-8342-b01a38ca0f47",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/106----------e3tnl09",
   "dur": 2663,
   "date": "2026-12-07T10:04:03+00:00"
@@ -1630,6 +1738,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F132d4063-8633-f091-4c7f-1b36321a2ee3.m4a",
+  "guid": "94ee3cce-df82-4602-ae24-768e54ff22f8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/105----------e3tnglo",
   "dur": 2808,
   "date": "2026-12-07T08:33:20+00:00"
@@ -1645,6 +1754,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F98a5204c-fbbb-b90a-74e5-af5bd46dfd6f.m4a",
+  "guid": "ba0359f4-f41d-4dfa-a627-01e8db487aa9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/104----------e3tngia",
   "dur": 1224,
   "date": "2026-12-07T08:31:11+00:00"
@@ -1660,6 +1770,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F845ee52a-ee04-31a4-1e6e-635006b79a6c.m4a",
+  "guid": "c96c235e-1181-4c12-a432-54a320901148",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/103----------e3tngh1",
   "dur": 2558,
   "date": "2026-12-07T08:29:29+00:00"
@@ -1675,6 +1786,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842554/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8d436be1-8374-cd5c-3b3a-f5fb4d7d703a.m4a",
+  "guid": "db386bfe-098b-4494-a39f-cb4cdc312195",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/102----------e3tngfq",
   "dur": 3001,
   "date": "2026-12-07T08:28:22+00:00"
@@ -1690,6 +1802,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F593ba329-66cc-19dd-fca9-e8ef09cdff7a.m4a",
+  "guid": "ddd0af08-4d05-4498-88b7-202ef97b5e18",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/101----------e3tnged",
   "dur": 3449,
   "date": "2026-12-07T08:27:15+00:00"
@@ -1705,6 +1818,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842395/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe27000da-a2cb-e1d6-dd6d-50048f9a85fe.m4a",
+  "guid": "cf00df6b-aa9e-491e-bebb-43caf9507f3d",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/100----------e3tngar",
   "dur": 2923,
   "date": "2026-12-07T08:25:08+00:00"
@@ -1720,6 +1834,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842298/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fbe3e3fa6-c499-dd61-1388-f8a7da250728.m4a",
+  "guid": "6f75bf89-bb9f-443e-aa85-1637bec3a1cf",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/99----------e3tng7q",
   "dur": 3574,
   "date": "2026-12-07T08:23:31+00:00"
@@ -1735,6 +1850,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ff0c109be-8669-014b-37a3-f055af46b647.m4a",
+  "guid": "075e2449-3dad-4551-9959-f51f344d7ab7",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/98----------e3tng54",
   "dur": 3382,
   "date": "2026-12-07T08:20:06+00:00"
@@ -1750,6 +1866,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130842123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F1b8907b7-248d-2568-09e4-6444185ab37d.m4a",
+  "guid": "b180e997-3897-45a2-ab00-ea2361204030",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/97----------e3tng2b",
   "dur": 3198,
   "date": "2026-12-07T08:18:57+00:00"
@@ -1765,6 +1882,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130841988/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F78182466-ee88-966d-f624-14632999ba05.m4a",
+  "guid": "79eb0bb1-e802-4717-b639-a2d9786676fa",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/96----------e3tnfu4",
   "dur": 2977,
   "date": "2026-12-07T08:16:01+00:00"
@@ -1780,6 +1898,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130841684/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd7106fda-22bd-9c07-9cf3-eb00e63830a8.m4a",
+  "guid": "a274d303-4bf8-4db1-8035-0fb218351bcd",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/95----------e3tnfkk",
   "dur": 3514,
   "date": "2026-12-07T08:12:04+00:00"
@@ -1795,6 +1914,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130841628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe2317f0d-a723-0a1f-0464-da0072a2b7a7.m4a",
+  "guid": "8a3d7f24-6757-4d5f-9f14-763952d4f4a2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/94----------e3tnfis",
   "dur": 3453,
   "date": "2026-12-07T08:06:39+00:00"
@@ -1810,6 +1930,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130841568/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7b160243-423a-6f0a-03f8-2fdf1f94b1ba.m4a",
+  "guid": "9c09ddbc-383f-4562-967c-ad9321f0c79e",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/93----------e3tnfh0",
   "dur": 3451,
   "date": "2026-12-07T08:05:21+00:00"
@@ -1825,6 +1946,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130838021/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F63d472b2-2d7f-8228-61a7-7be266e0c6fe.m4a",
+  "guid": "711e3523-a571-4c0d-8f44-35f6927f0bbe",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/92---------e3tnc25",
   "dur": 1644,
   "date": "2026-12-07T06:52:42+00:00"
@@ -1840,6 +1962,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837952/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F71c7c7ec-9966-36f0-25c5-74673b399d69.m4a",
+  "guid": "ff2cfee0-ac1a-49b7-9e02-7a032cc0addc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/91---------e3tnc00",
   "dur": 2900,
   "date": "2026-12-07T06:51:34+00:00"
@@ -1855,6 +1978,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F54e25005-6508-5c07-c776-f344872e262d.m4a",
+  "guid": "8789aeb8-4b2f-4a3c-83a1-dcbc044b790a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/90---------e3tnbu7",
   "dur": 2930,
   "date": "2026-12-07T06:50:24+00:00"
@@ -1870,6 +1994,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837840/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F0d520711-08be-0c71-a7c9-2848b715f663.m4a",
+  "guid": "90e0930e-0826-490d-b017-83e0c04a6f80",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/89---------e3tnbsg",
   "dur": 3717,
   "date": "2026-12-07T06:49:15+00:00"
@@ -1885,6 +2010,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F72342da1-a201-9083-9d7d-5bf1e998aaed.m4a",
+  "guid": "05096f66-cb00-415e-991f-52ea1be50201",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/88---------e3tnbot",
   "dur": 1871,
   "date": "2026-12-07T06:46:51+00:00"
@@ -1900,6 +2026,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5ebd0ce2-2733-7fc1-948e-c6229d6f9682.m4a",
+  "guid": "6748396c-8507-4fe3-a8ac-8f09a08ef11d",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/87---------e3tnbmu",
   "dur": 765,
   "date": "2026-12-07T06:45:41+00:00"
@@ -1915,6 +2042,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837625/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ff4cd8422-88aa-3394-ba67-a56fc1702308.m4a",
+  "guid": "80cc1989-830d-44c6-bfbc-7becbd8e0882",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/86------------e3tnblp",
   "dur": 2868,
   "date": "2026-12-07T06:44:34+00:00"
@@ -1930,6 +2058,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F0e24d653-394d-8e95-b9e6-a9b65132a119.m4a",
+  "guid": "c96fa451-cc67-4403-ac3f-9413971b641b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/85------------e3tnbkn",
   "dur": 2575,
   "date": "2026-12-07T06:43:24+00:00"
@@ -1945,6 +2074,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837515/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F22aca83c-c400-b014-8148-95deab0148eb.m4a",
+  "guid": "49213273-a6d7-4fdf-a1b0-cca62e304b30",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/84------------e3tnbib",
   "dur": 2977,
   "date": "2026-12-07T06:41:24+00:00"
@@ -1960,6 +2090,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837478/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5eea6b92-030e-7362-d461-22be88592312.m4a",
+  "guid": "35bfc5a0-11f0-4868-87c1-18214aa2f539",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/83------------e3tnbh6",
   "dur": 2599,
   "date": "2026-12-07T06:40:15+00:00"
@@ -1975,6 +2106,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F29f3f90c-9758-37c6-a7bb-a85e47bc9ffb.m4a",
+  "guid": "7a6beb36-3b32-4f75-934d-0ea64a5f14f9",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/82------------e3tnbei",
   "dur": 2930,
   "date": "2026-12-07T06:39:07+00:00"
@@ -1990,6 +2122,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa02e76a1-5dfc-e76c-2330-1b7bc24b32cb.m4a",
+  "guid": "6864f4a2-7583-458c-b8cf-787812e57e10",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/81------------e3tnbd9",
   "dur": 3206,
   "date": "2026-12-07T06:37:59+00:00"
@@ -2005,6 +2138,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837259/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7e942ddf-f1ee-e01d-dbac-27b40783c9b9.m4a",
+  "guid": "d98ae868-5108-4190-a295-f009ff9e7dd0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/80------------e3tnbab",
   "dur": 3256,
   "date": "2026-12-07T06:35:37+00:00"
@@ -2020,6 +2154,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837219/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F21e7e22f-26fb-937e-ef90-ad70532aafee.m4a",
+  "guid": "3b06607c-f6a5-4db5-9e46-07cb5a8b5485",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/79------------e3tnb93",
   "dur": 3134,
   "date": "2026-12-07T06:34:29+00:00"
@@ -2035,6 +2170,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837173/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdb9ef10c-a901-1654-d2d2-330bc5f63c6e.m4a",
+  "guid": "6aa80373-dd6b-46e5-b96f-1881745bb4ce",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/78---------e3tnb7l",
   "dur": 2655,
   "date": "2026-12-07T06:33:20+00:00"
@@ -2050,6 +2186,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837116/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffc41a8b2-d0cc-a52e-0051-935b781a185b.m4a",
+  "guid": "1945404f-3f5e-4c19-8428-05a547a1f235",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/77---------e3tnb5s",
   "dur": 2844,
   "date": "2026-12-07T06:32:10+00:00"
@@ -2065,6 +2202,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130837009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7b19165b-a824-cd72-0345-17ce14be20f3.m4a",
+  "guid": "015ac9f6-4270-480f-87fb-fc9ee88c6cb0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/76---------e3tnb2h",
   "dur": 2758,
   "date": "2026-12-07T06:29:46+00:00"
@@ -2080,6 +2218,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836961/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F4d126126-4180-37af-8477-c98a48b0a354.m4a",
+  "guid": "65fdc9c9-0b62-45a3-95ff-e0bd8dd34efe",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/75---------e3tnb11",
   "dur": 3171,
   "date": "2026-12-07T06:28:39+00:00"
@@ -2095,6 +2234,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fee52d2af-a4d3-246e-70bd-17d4c7e63296.m4a",
+  "guid": "5e62ebd0-fc45-4c85-a6a3-78e0a753cc8f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/74---------e3tnav5",
   "dur": 2991,
   "date": "2026-12-07T06:27:29+00:00"
@@ -2110,6 +2250,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F56ec0e04-35c6-a4ea-d512-5c4f3e2769a3.m4a",
+  "guid": "450de16e-105a-4f9c-a770-33ee085282de",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/73---------e3tnatb",
   "dur": 2819,
   "date": "2026-12-07T06:26:20+00:00"
@@ -2125,6 +2266,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe86a5a8c-336b-35d2-4348-f4e3d7faba81.m4a",
+  "guid": "74ff77b5-6c22-4224-adbf-347ef280a167",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/72---------e3tnar2",
   "dur": 2852,
   "date": "2026-12-07T06:23:43+00:00"
@@ -2140,6 +2282,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdc9d7da4-3d72-6687-fca7-c9a38d724621.m4a",
+  "guid": "06aac6e9-da54-43e3-8674-1fd6c8f7512c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/71---------e3tnapv",
   "dur": 2932,
   "date": "2026-12-07T06:22:34+00:00"
@@ -2155,6 +2298,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa56b8828-6e7b-7a09-3f73-772a2a1ff50b.m4a",
+  "guid": "3a6c07bb-5767-4a6c-a69f-5447525565c5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/70---------e3tnap1",
   "dur": 3440,
   "date": "2026-12-07T06:21:26+00:00"
@@ -2170,6 +2314,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130836665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa295e78a-9ee3-2125-94a5-70fd9a4da437.m4a",
+  "guid": "f2b4d9a5-b619-41a4-8259-b41bcb7e2e77",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/69---------e3tnanp",
   "dur": 2696,
   "date": "2026-12-07T06:20:19+00:00"
@@ -2185,6 +2330,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130832103/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F1ccd13d2-44cb-925e-1e68-32ea3e320880.m4a",
+  "guid": "80a50ff6-3549-470a-9430-0fde1be9fcb3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/68---------e3tn697",
   "dur": 2859,
   "date": "2026-12-07T04:24:53+00:00"
@@ -2200,6 +2346,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130832048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7dad1071-d870-6b46-7048-dff57229b9f7.m4a",
+  "guid": "634d1758-194c-4fac-bca6-343ece0b8d62",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/67---------e3tn67g",
   "dur": 3462,
   "date": "2026-12-07T04:23:46+00:00"
@@ -2215,6 +2362,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831991/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F3876185a-649a-c6cf-add4-08828d85a32e.m4a",
+  "guid": "473f0232-ba1f-429e-9d34-2983aab821d1",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/66---------e3tn65n",
   "dur": 2757,
   "date": "2026-12-07T04:22:39+00:00"
@@ -2230,6 +2378,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831951/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F01277d6b-730e-43ac-62d8-9caf8a2cf87c.m4a",
+  "guid": "f4cb521f-de81-4ab4-9b77-4f068e594bd6",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/65---------e3tn64f",
   "dur": 2826,
   "date": "2026-12-07T04:21:31+00:00"
@@ -2245,6 +2394,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fc415f594-c73d-ed3e-63ad-a55b307e138b.m4a",
+  "guid": "a8a2da67-13ae-4955-a570-f6491358c6b3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/64---------e3tn61d",
   "dur": 3323,
   "date": "2026-12-07T04:19:15+00:00"
@@ -2260,6 +2410,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F311321b7-9f9e-7179-39ef-0f4b32ce921a.m4a",
+  "guid": "6d55c886-f49d-4fc1-8fa7-350b0250628f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/63----------e3tn5vm",
   "dur": 2432,
   "date": "2026-12-07T04:18:05+00:00"
@@ -2275,6 +2426,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F071abe70-668c-f237-2e95-c1461dbaea62.m4a",
+  "guid": "5278192d-2368-4c1d-a1c2-7b6cb4a96eb3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/62---------e3tn5ud",
   "dur": 2738,
   "date": "2026-12-07T04:16:56+00:00"
@@ -2290,6 +2442,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F1678364f-5d1d-8289-2f18-287770457d57.m4a",
+  "guid": "64c127b8-5c7b-4f7a-9e47-25a2cb25dc2f",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/61---------e3tn5se",
   "dur": 2138,
   "date": "2026-12-07T04:15:48+00:00"
@@ -2305,6 +2458,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831604/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffaa703e4-f2b9-1791-aa2a-30edc1ebb2ea.m4a",
+  "guid": "ee57afc1-a506-4555-a567-436717601869",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/60---------e3tn5pk",
   "dur": 3062,
   "date": "2026-12-07T04:13:33+00:00"
@@ -2320,6 +2474,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9ef9383d-d134-119c-bc36-af1f9a2c8f0a.m4a",
+  "guid": "34b9c2cc-fa15-4294-b907-cc2fd1cbc044",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/59---------e3tn5o4",
   "dur": 2509,
   "date": "2026-12-07T04:12:25+00:00"
@@ -2335,6 +2490,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831508/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fcd18eae9-9ab9-2cd7-5926-ec84ca336d33.m4a",
+  "guid": "9d947016-217e-4041-aefc-37604a69c81c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/58---------e3tn5mk",
   "dur": 3416,
   "date": "2026-12-07T04:11:19+00:00"
@@ -2350,6 +2506,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F95bee071-c638-5106-0b10-be76c2585fb9.m4a",
+  "guid": "31af0228-8818-4eb1-90ad-6214a68ce7fb",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/57---------e3tn5l3",
   "dur": 3704,
   "date": "2026-12-07T04:10:10+00:00"
@@ -2365,6 +2522,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831344/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F61ee67d6-d54d-b9f8-179a-ab59db2e5cfa.m4a",
+  "guid": "196bf848-7833-45f8-837e-c4e6ae5009d5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/56---------e3tn5hg",
   "dur": 3588,
   "date": "2026-12-07T04:07:44+00:00"
@@ -2380,6 +2538,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F67d42407-b9f9-cb55-f7e1-279995bf1b72.m4a",
+  "guid": "114ee001-fc49-4178-ae1d-246a39e4edec",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/55---------e3tn5fq",
   "dur": 3459,
   "date": "2026-12-07T04:06:37+00:00"
@@ -2395,6 +2554,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831235/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe9a7e097-3427-7476-cbc3-c4688dcb0edd.m4a",
+  "guid": "dabf99fe-e0e7-44a1-867c-5fa9d0d28bd4",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/54---------e3tn5e3",
   "dur": 3452,
   "date": "2026-12-07T04:05:29+00:00"
@@ -2410,6 +2570,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130831188/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F3996ca32-c79b-2084-3809-6d1aa8bf4344.m4a",
+  "guid": "5677b81d-86d8-42ab-9161-5afca4cbf4b4",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/53---------e3tn5ck",
   "dur": 3778,
   "date": "2026-12-07T04:04:18+00:00"
@@ -2425,6 +2586,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130825242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F16deb2fd-e0bd-57df-2e1e-164de96488ae.m4a",
+  "guid": "53042548-ae63-4cd1-a43e-7ccf5c520b14",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/52---------e3tmviq",
   "dur": 3195,
   "date": "2026-12-07T02:24:30+00:00"
@@ -2440,6 +2602,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130825136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F5d17f2a0-f893-0fc2-11f6-98e9a7a18ca2.m4a",
+  "guid": "9fe1773f-2f9b-4f19-a059-7bd258641fa2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/51---------e3tmvfg",
   "dur": 3190,
   "date": "2026-12-07T02:23:20+00:00"
@@ -2455,6 +2618,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130825053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F15e37fc7-ddc8-076a-1c06-7420bf912ae6.m4a",
+  "guid": "5d4a2f89-86c6-4e96-99c9-f16138fc7fd7",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/50---------e3tmvct",
   "dur": 3159,
   "date": "2026-12-07T02:22:13+00:00"
@@ -2470,6 +2634,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824814/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6d9c612d-f7db-d60a-7f3d-5f1519d7fd46.m4a",
+  "guid": "c2b0f6f1-176d-470c-9fc7-b89e6b713e27",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/49---------e3tmv5e",
   "dur": 3512,
   "date": "2026-12-07T02:21:04+00:00"
@@ -2485,6 +2650,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F0aad912f-b848-af00-f855-fc561e4a38f6.m4a",
+  "guid": "8d4ac571-ded7-4bc2-807f-7d32fd9ef1f3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/48---------e3tmv05",
   "dur": 3662,
   "date": "2026-12-07T02:16:19+00:00"
@@ -2500,6 +2666,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F240da250-c2f4-528c-e7c3-19cab0b9c232.m4a",
+  "guid": "1f3cee26-c06c-4661-8660-a470552008f2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/47---------e3tmutu",
   "dur": 3400,
   "date": "2026-12-07T02:15:16+00:00"
@@ -2515,6 +2682,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffa21be47-8ac8-0068-5001-e18417bfdb24.m4a",
+  "guid": "672f1ac2-2c8f-4654-b68b-30ccd80129ce",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/46---------e3tmurg",
   "dur": 3372,
   "date": "2026-12-07T02:14:13+00:00"
@@ -2530,6 +2698,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824413/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F860c3f10-292a-b657-486b-a8172f089045.m4a",
+  "guid": "2fc187da-9040-423c-9ca0-ccc73e585bc2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/45---------e3tmuot",
   "dur": 3399,
   "date": "2026-12-07T02:13:06+00:00"
@@ -2545,6 +2714,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824249/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F6c31a2bf-9ffb-12d0-927f-41f79d6bdea2.m4a",
+  "guid": "7b67f90e-5197-4020-91f9-8b2184ec53e6",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/44---------e3tmujp",
   "dur": 2952,
   "date": "2026-12-07T02:10:42+00:00"
@@ -2560,6 +2730,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824163/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F1d182d68-d88d-3d15-f40f-c82018e7c3ad.m4a",
+  "guid": "159f5746-30df-4bf5-b659-8d8934fc52ec",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/43---------e3tmuh3",
   "dur": 2699,
   "date": "2026-12-07T02:09:38+00:00"
@@ -2575,6 +2746,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130824077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F966c7b68-4719-4b60-f211-836f7ba98979.m4a",
+  "guid": "29f17190-86b5-4a10-98fa-82b7b6df4561",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/42-e3tmued",
   "dur": 2878,
   "date": "2026-12-07T02:08:34+00:00"
@@ -2590,6 +2762,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130823991/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fbfb5089f-3baf-06c7-039e-5233050c0137.m4a",
+  "guid": "5b4457b7-30c8-4dd4-8075-4ee1d5050d87",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/41---------e3tmubn",
   "dur": 2949,
   "date": "2026-12-07T02:07:29+00:00"
@@ -2605,6 +2778,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130823672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9d425e68-fe74-77b2-a46e-983aa5980c79.m4a",
+  "guid": "849262e6-06d5-4588-9175-331da312fe94",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/40---------e3tmu1o",
   "dur": 3748,
   "date": "2026-12-07T02:06:21+00:00"
@@ -2620,6 +2794,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130823585/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fc2fb5116-04c5-ed81-8cc7-a41353f3764b.m4a",
+  "guid": "3707eb9c-7a4d-4244-97bf-083c398bec07",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/39---------e3tmtv1",
   "dur": 3483,
   "date": "2026-12-07T02:02:31+00:00"
@@ -2635,6 +2810,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130819376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fb09107cd-93ac-2f0e-b19d-9b6ac43e4479.mp3",
+  "guid": "1349bd2d-8a07-41d4-8ada-b93a5861e0c8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/38---------e3tmprg",
   "dur": 3682,
   "date": "2026-12-07T00:26:43+00:00"
@@ -2650,6 +2826,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130818829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ff426098f-1c41-dfca-1213-adc0125f9aad.m4a",
+  "guid": "95b71296-21eb-461c-afce-1770ac3a3663",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/37---------e3tmpad",
   "dur": 3407,
   "date": "2026-12-07T00:13:30+00:00"
@@ -2665,6 +2842,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130818647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F81ae8fe7-b045-2686-86f7-533ba982cc9a.m4a",
+  "guid": "99ccf203-6c46-4bd6-be30-2d08a3726519",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/36---------e3tmp4n",
   "dur": 3536,
   "date": "2026-12-07T00:09:35+00:00"
@@ -2680,6 +2858,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130818606/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F3bce4f66-2d24-8224-9f70-3bc5e8935776.m4a",
+  "guid": "fd748425-94a4-4b2d-b901-78029a4ef346",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/35---------e3tmp3e",
   "dur": 3607,
   "date": "2026-12-07T00:06:56+00:00"
@@ -2695,6 +2874,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130818522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7de2f991-7054-b458-f081-04e2030d8d72.m4a",
+  "guid": "b89128be-1cac-4d3f-8ab1-a79d34328781",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/34---------e3tmp0q",
   "dur": 3579,
   "date": "2026-12-07T00:04:58+00:00"
@@ -2710,6 +2890,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130818484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F90128bb3-79f1-bb68-8e3b-6f266caeda81.m4a",
+  "guid": "8574703c-6e4d-4bba-b2f8-099be633d0ba",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/33---------e3tmovk",
   "dur": 3686,
   "date": "2026-12-07T00:00:00+00:00"
@@ -2725,6 +2906,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130817170/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa94afb50-d1b6-53d5-3495-50855c5b2c75.m4a",
+  "guid": "2f0a91a7-b67d-4cbc-bbc9-3b9a08857992",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/32---------------e3tmnmi",
   "dur": 2614,
   "date": "2026-12-06T23:30:10+00:00"
@@ -2740,6 +2922,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130817132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa5bd3cef-c649-44f5-d919-ece162833a68.m4a",
+  "guid": "f020283e-1ce8-4a57-b6db-8d5a5e3c0ff5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/31---------------e3tmnlc",
   "dur": 3140,
   "date": "2026-12-06T23:29:16+00:00"
@@ -2755,6 +2938,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130817057/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fdaa5a51a-9545-11de-0ff2-30a12a63ad03.m4a",
+  "guid": "041886af-68eb-4095-917b-8e449e0b6320",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/30----------e3tmnj1",
   "dur": 3224,
   "date": "2026-12-06T23:27:22+00:00"
@@ -2770,6 +2954,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130817035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa7356db7-b2f5-f94b-4d37-9a17d68339a1.m4a",
+  "guid": "a088d454-2dfb-484d-b171-6ebcc99fc4a8",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/29----------e3tmnib",
   "dur": 3146,
   "date": "2026-12-06T23:03:01+00:00"
@@ -2785,6 +2970,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130815393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd4593a59-51a0-ab9e-3844-99567f989633.m4a",
+  "guid": "2094bc2e-5a93-4e71-9280-031897ef2bc5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/28----------e3tmlv1",
   "dur": 3040,
   "date": "2026-12-06T22:53:43+00:00"
@@ -2800,6 +2986,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130815357/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F5bce8a23-36fb-3fba-94b2-f69dd5235837.m4a",
+  "guid": "ff9a7d5d-0820-4221-8172-7d007f6c8441",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/27-----------e3tmltt",
   "dur": 2712,
   "date": "2026-12-06T22:52:51+00:00"
@@ -2815,6 +3002,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130815313/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F421fbe04-4859-47c7-b525-430691207bcd.m4a",
+  "guid": "e9ae5b76-0753-4aff-a224-5d95e98925b1",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/26----------e3tmlsh",
   "dur": 2726,
   "date": "2026-12-06T22:51:56+00:00"
@@ -2830,6 +3018,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130815273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F4b6c4aaf-2c96-533b-ed97-3c7859b05c5b.m4a",
+  "guid": "e76a6174-0e5c-44af-9380-6a8c8b910e67",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/25----------e3tmlr9",
   "dur": 2694,
   "date": "2026-12-06T22:51:05+00:00"
@@ -2845,6 +3034,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814704/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F1a4c816c-f79b-07ef-3812-3597f85668ce.m4a",
+  "guid": "631ca06b-b0d2-49b5-911e-e31ae1e55351",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/24----------e3tml9g",
   "dur": 3532,
   "date": "2026-12-06T22:37:18+00:00"
@@ -2860,6 +3050,7 @@
   "piece": null,
   "cont": true,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814661/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F39fd1b1b-5feb-b3fe-4648-a0ff283c2449.m4a",
+  "guid": "3e98ee09-e864-4104-a31e-57c72c5a0580",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/23-----------e3tml85",
   "dur": 1202,
   "date": "2026-12-06T22:36:23+00:00"
@@ -2875,6 +3066,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F19c89575-d7bc-a1b2-be4a-0d2ff60f1c7a.m4a",
+  "guid": "4238b7fa-f1c1-4623-b7b9-93feb9b12091",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/22-----------e3tml6t",
   "dur": 2050,
   "date": "2026-12-06T22:35:27+00:00"
@@ -2890,6 +3082,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F1d751f2f-5a11-d1de-321c-9d846754264a.m4a",
+  "guid": "e958941a-e982-4533-b2af-7a6c187612e0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/21------------e3tml5m",
   "dur": 3578,
   "date": "2026-12-06T22:34:35+00:00"
@@ -2905,6 +3098,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814039/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F63f62c41-bf17-31ad-9520-65dfa87a3359.m4a",
+  "guid": "fa9823fa-86be-47ba-bf10-821c04214c51",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/20------------e3tmkkn",
   "dur": 3379,
   "date": "2026-12-06T22:21:09+00:00"
@@ -2920,6 +3114,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130814004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F813bbdc1-685d-8aa9-fc38-728e322b342b.m4a",
+  "guid": "a158af73-d88c-4b38-a0c9-27056978e1d2",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/19------------e3tmkjk",
   "dur": 3257,
   "date": "2026-12-06T22:20:17+00:00"
@@ -2935,6 +3130,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130813967/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fedfcb972-5525-3f76-2b23-8fd79efd00bb.m4a",
+  "guid": "571ae992-b344-4826-8dda-0bcc67852746",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/18------------e3tmkif",
   "dur": 3284,
   "date": "2026-12-06T22:19:19+00:00"
@@ -2950,6 +3146,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130813917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Ffbab9572-af65-f537-17f5-fce183cc67f1.m4a",
+  "guid": "0a86f780-fc8f-4bae-a568-ff5650d06c79",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/17-------------e3tmkgt",
   "dur": 3154,
   "date": "2026-12-06T22:18:27+00:00"
@@ -2965,6 +3162,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd4b48d12-3526-7e4d-6785-46b84ad42a41.m4a",
+  "guid": "c5a43e95-34b9-4fbe-a0a7-40c70ad08f5c",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/16---------e3tmjdk",
   "dur": 3259,
   "date": "2026-12-06T22:10:04+00:00"
@@ -2980,6 +3178,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F1e44779f-cd29-47e6-7dca-bd283e05fe15.m4a",
+  "guid": "e9a942aa-c866-4e83-b3fb-f90a0d1c6f7b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/15---------e3tmjcm",
   "dur": 3527,
   "date": "2026-12-06T22:09:12+00:00"
@@ -2995,6 +3194,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812676/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa3aefb2d-70a2-e808-0f31-4805d834405d.m4a",
+  "guid": "8887a6c0-4f14-44c7-a097-e8e4afcdc8f5",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/14---------e3tmja4",
   "dur": 3783,
   "date": "2026-12-06T22:08:15+00:00"
@@ -3010,6 +3210,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812636/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F213f9eac-a5fb-d638-f2ff-bc4532dc5aeb.m4a",
+  "guid": "cdaf930e-2991-478a-b955-bc0d862f455b",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/13---------e3tmj8s",
   "dur": 3668,
   "date": "2026-12-06T22:07:23+00:00"
@@ -3025,6 +3226,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812512/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fea3a7eac-5503-6490-3894-e518fa3e551b.m4a",
+  "guid": "934e1b4a-d7ef-4599-bbef-0bcb08b1918a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/12---------e3tmj50",
   "dur": 2884,
   "date": "2026-12-06T22:04:42+00:00"
@@ -3040,6 +3242,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fe4a0c363-09eb-0138-774c-93f22d96d884.m4a",
+  "guid": "9d850194-1990-459b-9a6c-8353b4ea80f3",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/11-----------e3tmj3n",
   "dur": 2877,
   "date": "2026-12-06T22:03:45+00:00"
@@ -3055,6 +3258,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812438/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F37ecbbdc-a422-7247-d9c7-d4ad46544d4b.m4a",
+  "guid": "3857e06d-ea08-4575-8c22-e749ddf98abc",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/10-----------e3tmj2m",
   "dur": 3034,
   "date": "2026-12-06T22:02:52+00:00"
@@ -3070,6 +3274,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd828e68b-567f-b597-927e-0f1899d9653c.m4a",
+  "guid": "ff6a456e-6239-4262-ab23-2864bc72a122",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/9-----------e3tmj19",
   "dur": 3037,
   "date": "2026-12-06T22:01:58+00:00"
@@ -3085,6 +3290,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812257/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F903c4c69-c5a9-dc0c-8752-b6c59ed14e03.m4a",
+  "guid": "86eadaec-4fcc-426d-bf5f-fee90c531e90",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/8-----------e3tmit1",
   "dur": 3702,
   "date": "2026-12-06T21:59:15+00:00"
@@ -3100,6 +3306,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F0de2c40c-0c5c-3e0d-e5e6-dac6d8f58847.m4a",
+  "guid": "ef2afa60-1620-429a-9cf0-99a18f705c15",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/7-----------e3tmiri",
   "dur": 3740,
   "date": "2026-12-06T21:58:22+00:00"
@@ -3115,6 +3322,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130812178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F754b9789-c8b6-8280-6f51-ea4e4dd06ce3.m4a",
+  "guid": "7abab1c3-2ba3-47ab-baff-ea5cacd8ac41",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/6---------e3tmiqi",
   "dur": 3434,
   "date": "2026-12-06T21:57:27+00:00"
@@ -3130,6 +3338,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130811878/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa4f0247b-5d54-05a6-bd4e-01d0a7083546.m4a",
+  "guid": "9430c034-d432-452e-8860-0d4c239f3ba0",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/5-e3tmih6",
   "dur": 3766,
   "date": "2026-12-06T21:54:12+00:00"
@@ -3145,6 +3354,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130811866/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F3e5fe874-036c-9cc2-74c1-9716133d038d.m4a",
+  "guid": "0ebc08f6-4552-4b39-961e-16d0420e424a",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/4----------e3tmigq",
   "dur": 3668,
   "date": "2026-12-06T21:51:00+00:00"
@@ -3160,6 +3370,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130811738/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F7888b8fc-3d28-39ea-e6ac-3350764aedef.m4a",
+  "guid": "f8365f42-7409-4f97-b5ca-e239edd716ab",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/3-------------e3tmicq",
   "dur": 3371,
   "date": "2026-12-06T21:49:24+00:00"
@@ -3175,6 +3386,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130811552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F755ad622-8c0f-07a5-cd68-4d8bd6e7d2cc.m4a",
+  "guid": "0c7a26aa-28aa-4c87-bc58-1881cd2b3924",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/2-e3tmi70",
   "dur": 3574,
   "date": "2026-12-06T21:44:52+00:00"
@@ -3190,6 +3402,7 @@
   "piece": null,
   "cont": false,
   "audio": "https://anchor.fm/s/11b180260/podcast/play/130810939/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F5acb37c3-ca93-0093-1251-234c0ca6430c.m4a",
+  "guid": "487cb858-91c7-4f6e-8323-8bd550fdde51",
   "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/1-----------e3tmhjr",
   "dur": 3431,
   "date": "2026-12-06T21:40:21+00:00"
