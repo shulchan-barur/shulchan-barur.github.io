@@ -2,11 +2,13 @@
  {
   "id": "sU0fk60oAZE",
   "title": "הקדמה להלכות ריאות",
-  "dur": null,
+  "role": "companion",
+  "part": "yd",
+  "ep": 7,
   "from": 33,
   "to": 35,
+  "dur": null,
   "cont": false,
-  "part": "yd",
   "date": null
  },
  {
