@@ -86,6 +86,20 @@
     stage.append(audioCard());
   }
 
+  // companion videos: an intro / illustration that is part of the lesson, shown permanently next to the audio
+  (lesson.companion || []).forEach((c) => {
+    const label = c.title || 'סרטון מלווה';
+    main.append(el('section', { class: 'companion', 'aria-label': 'סרטון מלווה: ' + label },
+      el('div', { class: 'companion__head' },
+        el('div', { class: 'extra__icon' }, icon('video')),
+        el('div', null,
+          el('div', { class: 'companion__kicker' }, 'סרטון מלווה לשיעור'),
+          el('div', { class: 'companion__title serif' }, label),
+          el('div', { class: 'extra__sub' }, 'הקדמה והמחשה חשובות להבנת שיעור השמע' + (c.dur ? ' · ' + fmtDur(c.dur) : '')))),
+      videoPlayer(c.yt, label),
+      el('a', { class: 'companion__link', href: 'https://www.youtube.com/watch?v=' + c.yt, target: '_blank', rel: 'noopener' }, 'לא נטען? פתיחה ביוטיוב')));
+  });
+
   const btns = el('div', { class: 'btns' });
   if (hasVideo) btns.append(el('a', { class: 'btn btn--dark', href: 'https://www.youtube.com/watch?v=' + lesson.video[0].yt, target: '_blank', rel: 'noopener' }, icon('video'), 'פתיחה ביוטיוב'));
   main.append(btns);

@@ -269,7 +269,7 @@ def build(episodes, videos, settings=None):
             "piece": ep["piece"], "topic": topic, "label": ep["label"],
             "ep": ep["ep"], "date": ep["date"], "link": ep.get("link"),
             "audio": [{"url": ep["audio"], "dur": ep["dur"]}] if ep["audio"] else [],
-            "video": [], "extra": [],
+            "video": [], "extra": [], "companion": [],
         }
         by_key[lid] = lesson
         lessons.append(lesson)
@@ -279,6 +279,19 @@ def build(episodes, videos, settings=None):
             key = f'{ep["part"]}-{ep["from"]}-{ep["to"]}'
             if key in by_key and ep["audio"]:
                 by_key[key]["audio"].append({"url": ep["audio"], "dur": ep["dur"]})
+
+    # Companion videos (role "companion"): an intro / illustration shown permanently next to the
+    # lesson's audio, not instead of it. Attached by podcast episode number ("ep") or by range.
+    companions = [v for v in videos if v.get("role") == "companion"]
+    videos = [v for v in videos if v.get("role") != "companion"]
+    for v in companions:
+        part = v.get("part", "oc")
+        target = next((l for l in lessons if v.get("ep") is not None and l["ep"] == v["ep"] and l["part"] == part), None) \
+            or by_key.get(f'{part}-{v.get("from")}-{v.get("to")}')
+        if target:
+            target["companion"].append({"yt": v["id"], "title": v.get("title") or "", "dur": v.get("dur")})
+        else:
+            print(f'companion video {v["id"]}: no matching lesson')
 
     # YouTube: attach to lesson with same range, else create a video-only lesson
     for v in sorted(videos, key=lambda x: x.get("cont", False)):
@@ -291,7 +304,8 @@ def build(episodes, videos, settings=None):
             lesson = {"id": key, "part": v.get("part", "oc"), "from": v["from"], "to": v["to"],
                       "piece": None, "topic": "", "label": f'{to_heb(v["from"])}-{to_heb(v["to"])}'
                       if v["from"] != v["to"] else to_heb(v["from"]),
-                      "ep": None, "date": v.get("date"), "audio": [], "video": [item], "extra": []}
+                      "ep": None, "date": v.get("date"), "audio": [], "video": [item], "extra": [],
+                      "companion": []}
             by_key[key] = lesson
             lessons.append(lesson)
     for v in videos:  # continuations whose main lesson was created above
