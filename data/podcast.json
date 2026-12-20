@@ -1,5 +1,37 @@
 [
  {
+  "ep": 113,
+  "title": "פרק 113: חושן משפט, סימן פד",
+  "topic": "חושן משפט",
+  "label": "פד",
+  "part": "hm",
+  "from": 84,
+  "to": 84,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131811049/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fca8bffcb-4449-a284-babb-b4d41718827f.mp3",
+  "guid": "08a7e149-2b98-4d58-844c-3d57c672ecef",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/113-e3ul299",
+  "dur": 313,
+  "date": "2026-12-20T10:25:47+00:00"
+ },
+ {
+  "ep": 112,
+  "title": "פרק 112: חושן משפט, סימן פג",
+  "topic": "חושן משפט",
+  "label": "פג",
+  "part": "hm",
+  "from": 83,
+  "to": 83,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131810989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F436bbe80-2901-fb1f-c5b9-95419f81976f.mp3",
+  "guid": "f2686335-4fd4-40ec-8e0e-e208f448830e",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/112-e3ul27d",
+  "dur": 228,
+  "date": "2026-12-20T10:24:11+00:00"
+ },
+ {
   "ep": 111,
   "title": "פרק 111: חושן משפט, סימן פב",
   "topic": "חושן משפט",
