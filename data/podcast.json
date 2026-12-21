@@ -1,5 +1,37 @@
 [
  {
+  "ep": 115,
+  "title": "פרק 115: חושן משפט, סימן פו",
+  "topic": "חושן משפט",
+  "label": "פו",
+  "part": "hm",
+  "from": 86,
+  "to": 86,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131839224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F77971401-4063-0075-c733-197c437f33c3.mp3",
+  "guid": "3b39de7f-8137-4b29-b53a-39316d0c3007",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/115-e3ultpo",
+  "dur": 628,
+  "date": "2026-12-20T20:13:42+00:00"
+ },
+ {
+  "ep": 114,
+  "title": "פרק 114: חושן משפט, סימן פה",
+  "topic": "חושן משפט",
+  "label": "פה",
+  "part": "hm",
+  "from": 85,
+  "to": 85,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/131839040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F17c36735-8588-853c-0f0f-4039188ca860.mp3",
+  "guid": "5b64edf7-4687-4a4a-afdc-28ccaa33b188",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/114-e3ultk0",
+  "dur": 1011,
+  "date": "2026-12-20T20:10:33+00:00"
+ },
+ {
   "ep": 12,
   "title": "פרק 12: יורה דעה, שחיטה וטריפות, סימנים מח-נג",
   "topic": "יורה דעה, שחיטה וטריפות",
