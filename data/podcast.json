@@ -1,5 +1,37 @@
 [
  {
+  "ep": 14,
+  "title": "פרק 14: יורה דעה, שחיטה וטריפות, סימנים נז-ס",
+  "topic": "יורה דעה, שחיטה וטריפות",
+  "label": "נז-ס",
+  "part": "yd",
+  "from": 57,
+  "to": 60,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132014900/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8fe82bd1-6375-78d5-a403-30a9e2d0ed2f.mp3",
+  "guid": "3f9916ee-ee83-460c-9832-d39abf82b16c",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/14----------e3ur9bk",
+  "dur": 2537,
+  "date": "2026-12-22T20:08:15+00:00"
+ },
+ {
+  "ep": 119,
+  "title": "פרק 119: חושן משפט, סימן פח (חלק 1)",
+  "topic": "חושן משפט",
+  "label": "פח (חלק 1)",
+  "part": "hm",
+  "from": 88,
+  "to": 88,
+  "piece": 1,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132007952/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fd0ecd1c0-6c66-3cd6-9729-7241d56395a0.mp3",
+  "guid": "918f0303-e130-47da-a575-07507baf26cc",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/119-------1-e3ur2ig",
+  "dur": 991,
+  "date": "2026-12-22T18:11:47+00:00"
+ },
+ {
   "ep": 13,
   "title": "פרק 13: יורה דעה, שחיטה וטריפות, סימנים נד-נז",
   "topic": "יורה דעה, שחיטה וטריפות",
