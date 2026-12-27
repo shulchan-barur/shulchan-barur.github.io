@@ -1,5 +1,37 @@
 [
  {
+  "ep": 127,
+  "title": "פרק 127: חושן משפט, סימן צד",
+  "topic": "חושן משפט",
+  "label": "צד",
+  "part": "hm",
+  "from": 94,
+  "to": 94,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132340189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F526f9c4d-da1f-e2a5-b306-eb032354db65.mp3",
+  "guid": "2b775677-776e-438f-bd1d-82f6df0e2ff7",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/127-e3v570t",
+  "dur": 587,
+  "date": "2026-12-27T10:34:34+00:00"
+ },
+ {
+  "ep": 126,
+  "title": "פרק 126: חושן משפט, סימן צג (חלק 2)",
+  "topic": "חושן משפט",
+  "label": "צג (חלק 2)",
+  "part": "hm",
+  "from": 93,
+  "to": 93,
+  "piece": 2,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132339509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F37563f30-e644-16ce-9025-2bec1a3665ff.mp3",
+  "guid": "dd151b9c-0895-409d-be8b-36f76ec39c16",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/126-------2-e3v56bl",
+  "dur": 511,
+  "date": "2026-12-27T10:32:38+00:00"
+ },
+ {
   "ep": 125,
   "title": "פרק 125: חושן משפט, סימן צג (חלק 1)",
   "topic": "חושן משפט",
