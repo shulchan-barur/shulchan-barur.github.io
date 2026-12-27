@@ -239,7 +239,7 @@ def merge_youtube_rss(videos, xml_bytes):
             continue
         videos.insert(0, {"id": vid, "title": title.split("|")[-1].strip(),
                           "dur": None, "from": min(frm, to), "to": max(frm, to),
-                          "cont": cont, "part": "oc",
+                          "cont": cont, "part": detect_part(title),
                           "date": entry.findtext("a:published", namespaces=ns)})
         added += 1
     return added
