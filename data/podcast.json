@@ -1,5 +1,37 @@
 [
  {
+  "ep": 125,
+  "title": "פרק 125: חושן משפט, סימן צג (חלק 1)",
+  "topic": "חושן משפט",
+  "label": "צג (חלק 1)",
+  "part": "hm",
+  "from": 93,
+  "to": 93,
+  "piece": 1,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132294847/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F9d516d8c-b6b3-8eab-dd3a-aa33370d6ba9.mp3",
+  "guid": "e07995be-b431-4bbf-9aa5-a0b4e8364df8",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/125-------1-e3v3qnv",
+  "dur": 806,
+  "date": "2026-12-26T22:08:50+00:00"
+ },
+ {
+  "ep": 124,
+  "title": "פרק 124: חושן משפט, סימן צב",
+  "topic": "חושן משפט",
+  "label": "צב",
+  "part": "hm",
+  "from": 92,
+  "to": 92,
+  "piece": null,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132294686/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F87eb38ed-c61c-9cfb-2ddb-0c73a8a6850d.mp3",
+  "guid": "53794dad-5820-44c0-abf7-274daec3277c",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/124-e3v3qiu",
+  "dur": 747,
+  "date": "2026-12-26T22:07:11+00:00"
+ },
+ {
   "ep": 16,
   "title": "פרק 16: יורה דעה, שחיטה וטריפות, סימנים סד-סו",
   "topic": "יורה דעה, שחיטה וטריפות",
