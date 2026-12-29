@@ -1,5 +1,37 @@
 [
  {
+  "ep": 131,
+  "title": "פרק 131: חושן משפט, סימן צז (חלק 2)",
+  "topic": "חושן משפט",
+  "label": "צז (חלק 2)",
+  "part": "hm",
+  "from": 97,
+  "to": 97,
+  "piece": 2,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132514851/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fa07300ad-8bd6-15c0-b0be-7964a2f48040.mp3",
+  "guid": "f2fffd2f-2301-4481-8582-27bed69db55c",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/131-------2-e3vahj3",
+  "dur": 932,
+  "date": "2026-12-29T10:38:51+00:00"
+ },
+ {
+  "ep": 130,
+  "title": "פרק 130: חושן משפט, סימן צז (חלק 1)",
+  "topic": "חושן משפט",
+  "label": "צז (חלק 1)",
+  "part": "hm",
+  "from": 97,
+  "to": 97,
+  "piece": 1,
+  "cont": false,
+  "audio": "https://anchor.fm/s/11b180260/podcast/play/132514752/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F78659dc8-b580-0b8f-1376-c5060fb66354.mp3",
+  "guid": "9ae76050-b84e-4e49-952e-fc1a30d0128b",
+  "link": "https://podcasters.spotify.com/pod/show/shulchana/episodes/130-------1-e3vahg0",
+  "dur": 595,
+  "date": "2026-12-29T10:36:16+00:00"
+ },
+ {
   "ep": 18,
   "title": "פרק 18: יורה דעה, איסור והיתר, סימנים סט-ע",
   "topic": "יורה דעה, איסור והיתר",
