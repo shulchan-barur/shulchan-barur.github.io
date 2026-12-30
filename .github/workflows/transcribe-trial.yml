@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install faster-whisper
+      - run: pip install faster-whisper "av==14.*"
       - run: python3 tools/transcribe.py 1 yd
       - name: Save the transcript on this branch only
         run: |
