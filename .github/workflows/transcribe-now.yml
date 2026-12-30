@@ -1,0 +1,65 @@
+name: Transcribe lessons (first in line)
+
+# Runs when tools/now.json (lesson names from tools/batch.json) changes, next to the long batch.
+on:
+  push:
+    branches: [transcribe-trial]
+    paths: ["tools/now.json"]
+
+permissions:
+  contents: write
+
+concurrency: transcribe-now
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.pick.outputs.names }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: transcribe-trial
+      - id: pick
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, os
+          todo = [n for n in json.load(open("tools/now.json")) if not os.path.exists(f"transcripts/{n}.srt")]
+          print("names=" + json.dumps(todo))
+          PY
+
+  transcribe:
+    needs: list
+    if: needs.list.outputs.names != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        name: ${{ fromJson(needs.list.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: transcribe-trial
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3-turbo-ct2
+      - run: pip install faster-whisper
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: python3 tools/transcribe.py "${{ matrix.name }}"
+      - name: Save the transcript on this branch only
+        run: |
+          git config user.name "shulchan-barur-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add transcripts
+          git commit -m "Transcript ${{ matrix.name }}"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin transcribe-trial && git push origin HEAD:transcribe-trial && exit 0
+            sleep $((RANDOM % 15 + 5))
+          done
+          exit 1
