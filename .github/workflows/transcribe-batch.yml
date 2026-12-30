@@ -18,6 +18,8 @@ jobs:
       names: ${{ steps.pick.outputs.names }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: transcribe-trial
       - id: pick
         run: |
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
@@ -38,6 +40,8 @@ jobs:
         name: ${{ fromJson(needs.list.outputs.names) }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: transcribe-trial
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
