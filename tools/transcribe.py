@@ -1,23 +1,27 @@
-"""Transcribe one podcast lesson to timed text, to find where each siman starts."""
-import json, subprocess, sys, time, urllib.request
+"""Transcribe one lesson from tools/batch.json to SRT, to find where each siman starts."""
+import json, os, subprocess, sys, time, urllib.request
 
 import numpy as np
 from faster_whisper import WhisperModel
 
-ep, part = int(sys.argv[1]), sys.argv[2]
-lesson = next(e for e in json.load(open("data/podcast.json", encoding="utf-8")) if e["ep"] == ep and e["part"] == part)
-req = urllib.request.Request(lesson["audio"], headers={"User-Agent": "Mozilla/5.0"})
+name = sys.argv[1]
+url = next(e["url"] for e in json.load(open("tools/batch.json")) if e["name"] == name)
+req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
 with urllib.request.urlopen(req) as r, open("audio.bin", "wb") as f:
     f.write(r.read())
 pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "audio.bin", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout
 audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
-t = time.time()
+
+
+def stamp(s):
+    ms = round(s * 1000)
+    return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
+
+
 model = WhisperModel("ivrit-ai/whisper-large-v3-turbo-ct2", device="cpu", compute_type="int8", cpu_threads=4)
-print("model loaded", round(time.time() - t), "s", flush=True)
 t = time.time()
 segments, info = model.transcribe(audio, language="he", beam_size=1, vad_filter=True, condition_on_previous_text=False)
-lines = [f"{int(s.start)//60}:{int(s.start)%60:02}|{s.text.strip()}" for s in segments]
-took = time.time() - t
-head = f"# {lesson['title']} | audio {info.duration:.0f}s | transcribed in {took:.0f}s | {took/info.duration:.2f}x"
-open(f"transcript-{part}-{ep}.txt", "w", encoding="utf-8").write("\n".join([head, *lines]) + "\n")
-print(head)
+srt = "".join(f"{i}\n{stamp(s.start)} --> {stamp(s.end)}\n{s.text.strip()}\n\n" for i, s in enumerate(segments, 1))
+os.makedirs("transcripts", exist_ok=True)
+open(f"transcripts/{name}.srt", "w", encoding="utf-8").write(srt)
+print(f"{name}: audio {info.duration:.0f}s, transcribed in {time.time() - t:.0f}s")
