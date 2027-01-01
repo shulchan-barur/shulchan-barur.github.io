@@ -279,6 +279,13 @@ def build(episodes, videos, settings=None):
             key = f'{ep["part"]}-{ep["from"]}-{ep["to"]}'
             if key in by_key and ep["audio"]:
                 by_key[key]["audio"].append({"url": ep["audio"], "dur": ep["dur"]})
+    # Recordings uploaded out of study order: settings "audio_order" gives the episode numbers of a
+    # lesson in the order they should be played. Episodes not listed stay after them.
+    for lid, order in (settings.get("audio_order") or {}).items():
+        if lid in by_key:
+            part = by_key[lid]["part"]
+            rank = {e["audio"]: order.index(e["ep"]) for e in episodes if e["part"] == part and e["ep"] in order}
+            by_key[lid]["audio"].sort(key=lambda a: rank.get(a["url"], len(order)))
 
     # Companion videos (role "companion"): an intro / illustration shown permanently next to the
     # lesson's audio, not instead of it. Attached by podcast episode number ("ep") or by range.
